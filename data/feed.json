@@ -1,104 +1,146 @@
 {
- "atualizadoEm": "2026-12-07T10:51:32.020Z",
+ "atualizadoEm": "2026-12-08T01:04:23.292Z",
  "noticias": {
   "saude": [
-   {
-    "titulo": "Brasil e Cuba reativam parceria em saúde com foco em vacinas e formação",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPa0cyMlpVQUJDbHU2RGJtcktxV25QT3I1Y2Y3OUlvM1NfcE11V3NzakRvRXpKTUtscWlNU0MxVUhOYWlycXM3OTZwMDR4RXpxSkw5WU1BYnR1S2FTS0gzX3RBSjRVLUJPUzhrNVBFWU1CVDlVaFptV0JXR1JLR0lFNWRUNXlCcnRFZWtyQ3ZJVEF5LXJRNFk0OGdtZlJnSHhOYmw5MVNsQVY?oc=5",
-    "fonte": "HealthNews",
-    "data": "2026-12-07T09:45:19.000Z"
-   },
-   {
-    "titulo": "Ministro da Saúde do Brasil em Cuba para reforçar colaboração entre os dois países",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRTRlb2huNF9TekRKcDBkZ05WWDhpWWM4d0ppRkZJRUtHU1dzcHNVbS0zdExWazlGdlZaeS00NldwWVR5QS1UOHlBT3gxaVhkYWYyWHRVd2ZoeElkdmM5SVpIaTdXTFBHc2c4Ui1DdS1MUHlQZnZ0b2hWYy1wcTMxRzNLTGRsUlNuUWVwdUE4ZkFiYWhubXlXLW8tRkF6SU9IclVRVUhxNTVIWkZIb0I0RF94Sm9EdkHSAbcBQVVfeXFMTUU0ZW9objRfU3pESnAwZGdOVlg4aVljOHdKaUZGSUVLR1NXc3BzVW0tM3RMVms5RnZWWnktNDZXcFlUeUEtVDh5QU94MWlYZGFmMlh0VXdmaHhJZHZjOUlaSGk3V0xQR3NnOFItQ3UtTFB5UGZ2dG9oVmMtcHEzMUczS0xkbFJTblFlcHVBOGZBYmFobm15Vy1vLUZBeklPSHJVUVVIcTU1SFpGSG9CNERfeEpvRHZB?oc=5",
-    "fonte": "Correio da Manhã",
-    "data": "2026-12-07T06:18:00.000Z"
-   },
-   {
-    "titulo": "Brasil registra queda inédita de HIV e aids em 40 anos e mortalidade cai 35% em uma década",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTXFPeWFpQWdCbjJLcXZrUnNWMmtXS1VWc2lFcnZQS1BjTFpiV2I1dGpVQkg4blEwUGNEZVNxYkk3TXhUYzNSWmwwd0kyMjJPa2hSbGNiMEktdFpBbHJBdEEzVWJCVHBLa1dkbzhSR2FWa2R6a1FCWjNkSlZuMy1BaDJLRDBrREdZVnRHTGZObUdFQ2lXWEJlcmQxTHEtUnJOWEZR0gGoAUFVX3lxTE9KQ2MxNG9FYWpKRUNGdk00R29EMlJnMTJ1aFhMNHhEOWM1Z0pVd3FnODF3WW5fd2l1a2o3SFF0dklCVE1IZzVCMmQwdTlGZGxua0dQam9VdUtjNkJMZWpUZWdEYlk2UVh3S3htSGl3STd5SHpwcHFXTkc5cVBRLS1LLXNjOF9ia1h1cjllY00zdlh5d1NyU0tzU0hoZmdENHJFdlUzN2ZWeQ?oc=5",
-    "fonte": "Diário de São Paulo",
-    "data": "2026-12-06T19:24:02.000Z"
-   },
-   {
-    "titulo": "urso online de Arte, Cultura e Saúde Mental oferece 180 vagas gratuitas",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZzlFQ1JrSFVCUnBUTzhvTFJ1MV9XMDR6RTlzRkFIdEpCeVA4WkNvS1Q4MENoRWZLVy03RVRCVFpybHd4OTd6bEVOM09rekVVTjNlRUhsWFoyOEFhVklUd2VJcnpoZ1JGQnVTMTRmZ2NyaHBMRkZPWGpmbTR6bE1ueE85NHNnS3hLWEcxenpfeE44V0FNWlYzTm9DZ1QzcTBOem5zUEc5VdIBrAFBVV95cUxPX21LWmt0U1FEVnRoUE1RNzNMTXRxY2FrVU5RSmtaRWVFQ0pvTWt3SnFrcXJVWDlQdXFtaU5raG96dUpjN3lZS3hmeEhzOXlUSnJEeVVUdFh3WFh6NmZYNHRwTXdocENZeDNhZXRnNjN5MUZNT0RsRW02VkR5akNLc0JPRzRBbktxZncyVWxhRkhtRldSYXRGcVRvTkZnZmhjZTlIN2tkLS1MUFhy?oc=5",
-    "fonte": "Brasil 61",
-    "data": "2026-12-06T18:00:00.000Z"
-   },
-   {
-    "titulo": "Brasil registra queda histórica de HIV e aids, mas infecções avançam entre mulheres e idosos",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObGs0LVNucU1qdF81bU5TYnR2dVVfakNFQnNhM0FPaW5mNmE3M2txNDdTYmVhU3pYQUtPNjVTRjFmYVQ1ajZYSDJ6OFFEVnJLMnl1SGhkb0NxQzhBODBkNzY0dnNYUGRLYXhHeEpaZjRCaVV6ZF9wa1JrX0praUprZ01uVUZjN3VZ?oc=5",
-    "fonte": "Brasil Fora da Caverna",
-    "data": "2026-12-06T11:54:27.000Z"
-   },
-   {
-    "titulo": "Emenda da Segurança Pública amplia policiamento municipal, mas investigação continua com a Polícia Civil, reforça especialista",
-    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNNXUxSTU2aFZYOUwtWktpbndaWDUtX3BHYUdtM3F6b0dhYmQ2ekpTaXEtall1bU9JX0FEQ3I5ZjlGQWNWNW5ieTNSaEEzWDBYbXNsSnRzMHlkb3I4SjBlWTBPQ2VCcF92bExlVWlCeFNDSDNIQ2V0YmFxbExPM3Ixa1pudkpZS0E2X2ozUWs1cnB5V2ZRRGhvX1pwMEdQVlZtVnctdHV4Z3ViZU5pb2dfVnpsWGp1ZEE2VzBxWE1FNHJmMUpxaXVXWlE3WEhKU3pmSGNYMEQ5anhYaHJMckpHRjczdTV5cDZZVDlVeXVnSDHSAfYBQVVfeXFMTl9RMjIyTUoyWjlmTnJwb1J2SXd5bnJTcVJ5SXRmeHNYbkx4VjZrUHJsZERQZGh0dFdkSlpvS0QyRUZRUll5aENfVGZ3SGdvZktSbU1WN0YxTXVPUTVfLWlPX0xVMW5iZHFJanJRN2R0el9ibFNCVlEtaUt5R19UWGtnRVZJdl8wQ2FOMmJJWnZtS1lvYi1nd2FrNzhGQU0ycnVSWmI4WV9JWDBWWVp0QUVydkZXNXBOTVVMWVdLODhKNHBxRFNPQkZhakZUcW8yT09NVHBXdWtqeUtIOG9mamhUZkpMWHg2Y1J3YVB1TnVjVmlLM0FR?oc=5",
-    "fonte": "Brasil 61",
-    "data": "2026-12-06T05:00:00.000Z"
-   },
-   {
-    "titulo": "Brasil alcança feito inédito após 40 anos no combate ao HIV e à Aids",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTkpRX0VnT2J6eWJjQkpTbk9BREZndnM4OVdyY09LMEQyamlFejNWTjhDUXlwVXluV3BTM1pzeC1FM2ZDZVliNjRUaF9TU0p4M0w5WmVhbXkwT1VZQmJDVGpjQUxzQnEtNDlWUktGdFNPaU9QdGJVN0xGLVNTU3BpOGFaaW1obEZzTUhYX0hLUkdMcVZWeGZfTURVZE5jWEd3YXgxUVNDSnN2bWE4bVlfbW9FaTgyVjhrS09wQ2xB?oc=5",
-    "fonte": "Blog do Paulo Pereira",
-    "data": "2026-12-06T02:23:26.000Z"
-   },
-   {
-    "titulo": "Brasil registra segunda morte por mpox em 2026",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4akJwb3QxUkp2bW15MTBETmNfQlJka0JZZ3h5WlJPcnlTQ0lxQzFRS2lTamFyYV9SVVk0b1VSLVNsdGpHc2lxbFMyZmJaT1lwV2NsWC1CNFFmUDNHMUVoT2NIQ2w?oc=5",
-    "fonte": "Revista Newslab",
-    "data": "2026-12-05T23:53:26.000Z"
-   },
-   {
-    "titulo": "Santarém registra 434 casos de intoxicação por fumaça em 2026",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdmhaaVlsWkg4QkhHcXBoTks5QVFGVVZNQ3FnY0FzV3JhWXRsYmYyZEtCQ3piWTh5aDFfVG9vVmpVdEJCaUZOTUpWWUY1cDdETEtyaGZkT21SQTgydGZjLWZSUFJxSFlxMlJWSmd0U3o5TWxPczN0cHdobWhDeXR6dUNBVmVoaC12ZnF3T0t0ak9Kem1FX1lsME9OWDlZWUxkbjhRVlUwaXhuV3QwMG96VWdWcUU1S1o0STVsYmc3dU5BQQ?oc=5",
-    "fonte": "Agência Brasil",
-    "data": "2026-12-05T21:05:00.000Z"
-   },
-   {
-    "titulo": "RJ confirma 2ª morte por mpox, e país soma 2.200 casos",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQm90LWZzbVRJU0tLT3hyc2ZqTzJPdVlWc09nS25fWDZrTzRrN0R2dS12QnJuNGFhNmpFODZsT1Z0THNtR2VlWHYwTWNMLXAydHpSTHlXQ3FpY2ZzcVdnVF9FRG4xWWFFQ0FFb3BKUmxmblF3NWc4RHNkUVo5YUZ4MDAtVUJqR2M1VWhscG5PZ0Ewa3R3N0RyeUZqenZTX1FKcm5pc0lWdk1kNm9TTUc2aXhUQ0cyNVNESXc?oc=5",
-    "fonte": "TV Sim Brasil",
-    "data": "2026-12-05T19:02:50.000Z"
-   },
-   {
-    "titulo": "SUS: Mais Médicos Especialistas supera meta e chega a 2.036 contratos",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMjFHWWtDZW5YMGhvM0JTRm5qckRUZTR6b1JCNmZUeFpWeF9rRUJNMWpiU1k0X0JldXZaNGFOaXNjUkVNcWlhX1NCblB4UjJERkQzRTNJUjBjd0JCWjNJanBXRDJrSVZIajhhZU5CcXdxNzhXNmQ2Szc3WGtFMkxCUWRFRXJhZDJqT092SUtON1hodjM1QXllbWdpdXBnQXdEZFB0YUN0MTlTRkhsLUxGcWNfRmp5Mm55V1NsUg?oc=5",
-    "fonte": "Agência Brasil",
-    "data": "2026-12-05T17:34:00.000Z"
-   },
-   {
-    "titulo": "CATALÃO CONQUISTA QUATRO SELOS E SE TORNA REFERÊNCIA NACIONAL NA SAÚDE PÚBLICA",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTFlab0EwTGFvOC1zMnZQSGt6VTA1V1V5VE9JeWpOUjFUdWswajV0dC1IQ2tHQ1BjZV9DM0xsajJRREFxeG9GdUN5bVVzXzBWeDFIdHg5dVNKMUdMTExWNDFVZVZnRzhhWUJhUGRTbUpnRWVWSXJIZlVtSDFfcHFDeUswZXJWVlp5ZHBIWlRqbl9iWTZubG0weTdWOGtWZzVqWkhsTGFYd2Fsa25OeUtsR0I4YzlxSVVIXzJJ?oc=5",
-    "fonte": "Portal Serra Dourada News",
-    "data": "2026-12-05T17:31:03.000Z"
-   },
    {
     "titulo": "Pela 1ª vez em 40 anos, Brasil registra queda simultânea de HIV, aids e mortalidade",
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbGFkZkVGZmNSMENPTlVpTWlZNERPdVgwV3d0ZG1POFN0UWYyLUtZZzhET2F2alVwT1JuMjcyaFFKb1JsbjBmYXZsU05BeFpJd0szTUI0cnNwU3RpeEVjQ2tVYlJvellzRml2MFRmRUpVcmhtaS1pQngyRDNRN0hsb0Y0R3lYbDVXYjVIYjhIaUFXVWVDRGxVejJaeFV6eHVYZXdRSjVnaFFYTDNVUkVPYjhabjI?oc=5",
     "fonte": "VEJA",
-    "data": "2026-12-05T14:53:06.000Z"
+    "data": "2026-12-08T00:16:11.000Z"
    },
    {
-    "titulo": "Vereadores protocolam pedido de CPI para investigar saúde pública de Timóteo",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYTRPY3lWYTVCTmRCaHB5dlpLQzJCaF90Nml1REdxb04tVXJrWGtjQXB2dVZaeVN6eXBVMjBMTnQ3STBkUVZ0N1dXdkpMR0E5SWhnS2MtOGJwdElLWXpNa2gzc3JuaktValY5OVpNbktCdERIZVdiSTBlRUtleEl4Y1FKZTQtVVdXT2N4WXVBSVotRE82NDVVdVdmVzdWbVlqOHFFcFRKWnBFZ0xCRUNpMnY3WktwSGVCdWhGbHV1bw?oc=5",
-    "fonte": "Portal Diário do Aço",
-    "data": "2026-12-05T12:48:00.000Z"
+    "titulo": "Ministro de Lula, Alexandre Padilha visita Cuba para ampliar cooperação na área da saúde",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQaVY3Mm8wWmIxaG5hbko4SG10SHJ1MkVFTUx1aDlsOUZWeTBWa1NzVXRZSlJ3LUthS3BpcUVycFkwSGYzS1RHRFAzRXE1ZmNSSENZWGdEOGZaaTBFOGUtOFR1Q1BEcjVQZXBoM19yZlZGODRvbnR2ZlBuSExzZzFvY0tMRVZjSHYtYXJSb1ZwQ2dlSC1OcHBvZmFwOW5hNTNWZ0hNTEJpUVA1d29oY0s0OFNFS0FZMHlpVF84Z2w5VDFQQnV6ckhsNTdZYw?oc=5",
+    "fonte": "Brasil de Fato",
+    "data": "2026-12-07T23:58:00.000Z"
    },
    {
-    "titulo": "Bolsa Família, uma política de saúde pública",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQzFmaS1tWDlDeEFlTGh6dF9qaGZnNzJDTlJzWlJ3ZzRFOElNNnFSX2NmWHZsZHhuSW5VdDlZbGJseW1sWVdoTTN2dzd2MGlfcG14Qk40d0stc250eDFmZlNQOWItODJ6dURGUGJlcG8zSnBiQ2t0akotN1hpMGlPVWNMdkpYNWMtX1E?oc=5",
+    "titulo": "Padilha leva comitiva de 40 pessoas a Cuba e classifica sistema de saúde como referência",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWmlteG8wMmRlSnJOZGxEQWxDakNNU3kzTTlyTWt2VVN0U0ZRWEdZZGxmV1J3NzloQ2NqTUlEeEMyd1NxcUpSdFZSVi01cWNtYXZiRHM0aXNDblJOUkowd2NsZnB0dWYzZGZhamJXblFzQzJSNGJ5UWtmUVhJRDY0ZVFmX24tejJFbUUyTGFzM2J3ZEdQWTYyeFU4SkE3YjU4dFg5OHlKeUVOU04xWDZfejVWdTdDR1h1UDI5U0hNQm1YUWVkTUE?oc=5",
+    "fonte": "BRASIL NOTÍCIA",
+    "data": "2026-12-07T22:48:00.000Z"
+   },
+   {
+    "titulo": "Secretaria de Saúde inicia elaboração do plano setorial voltado para enfrentar os impactos climáticos na rede pública",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbkU0V3E1aHRGVm11ODFmTDMyT3F1Qjl3akdtZ0ZlejdnQXREUHMxWkYwV253eEdNZVRFU3lfR3JvMldzdmFEMjNlWHcycXNXY1A0NklrZWU5S2NkNVVZcFQyNWd1MzM5a2wyQ2EzOWM3cjFseUhreTBqTmttWUZGbmJicEFpY1lfVnNLNHFINGNZMGRpSVhpVXZCZHFpY1BXdzlKa3FFWHNsZEEwTXEyZUcwTTJEdXV6d2VvaDRWNVhkekJQT1FUWlhiVS3SAdIBQVVfeXFMT3R3ai0xdUFvNThKdkNKbWRxRklGMXJMYlNnTHVOYkd2MEx0LVJkQV91MGxfTkpJRGx1RkE1dV9kZm1FbnpsWmxFV2EyUmNxU2VNVW94UFE5SmVPR2hJdGJFUGhvZENsUkdIUEtMbkJLZ3Uta2FfdWpKTTBOSklOdVRiYk95NkxpazJiaC1oS25BeC1ZU0RDaDh0SEZpQndsUUk3Um9BWTVTUk41MU9GdXVvWTBNZGhuODROWERYRFRfUGxZTmNTajhMWEN2aWpreWhR?oc=5",
+    "fonte": "PDNews",
+    "data": "2026-12-07T21:37:36.000Z"
+   },
+   {
+    "titulo": "Padilha vai a Cuba com 40 pessoas e elogia sistema de saúde",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORm82WVN0bzRycTg2NGFoQk1mbU4xXzZ1VjJfbjhwQ2RZTUp0QmFkcVo4cmlReTM4dGp1cEdDRmYxdkFYNWQ0NTByaEtBR2k4bC1JeU9wSXdTcXJucjhxMVNCdUM3SW1Fdi1WQUV2ZFFzUnNCaWN3MlZONWJhODVDa2VkS1BaajlmQ09pZjhjckRoRjdtWUNnVFJMUXNSbXVTUGg5M2FIQ1h4Z24x?oc=5",
+    "fonte": "Pleno.News",
+    "data": "2026-12-07T21:33:00.000Z"
+   },
+   {
+    "titulo": "Brasil registra queda simultânea de infecções por HIV, casos de aids e mortes pela primeira vez em 40 anos, diz ministro",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQaFByX1BzRjN4bDR3WWd2RlFkc2dCNVVLdHVPYjc0QWJMNVVkT1RyQ1J1WUZJdF9GcGV6bWF4Qm5Ca0pOcHV3a3ZiWXk3Sy1qLV9UZ0E2MjBzNXMzUElpRVBkNlNqUXR5NEktY1Q0WW4xRlRwbG1xRENxVC1LUjNZdmNDQWFiZkRMSlVjX2wwQy1STWszMTRValFGclNJdkdLUmY3WGRMNEdHZVFCS1FMNW9xRGhnSTlxLXB2QzN5UWhtVV9oYWhTa053RkdHQXhFdGxicVlic1BRdUNZWUtQZDZwSQ?oc=5",
+    "fonte": "Radar Amazônico",
+    "data": "2026-12-07T20:31:08.000Z"
+   },
+   {
+    "titulo": "População trans enfrenta barreiras no SUS, mostra pesquisa",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR2NpMUdpLU5sdTNOSzA1UTliSTN6ZUVkd05GSkxHSFIyMEVnWEk3MVFweDlfVDZZcndfdTlHOHdsazFhWWlqUmZRSXpKT0JEcVBkbV9xWUg4YnhCb1NKTXJDQXRKSkJieVVheVItbE43Ym8tYWZYREVlOVFMSzh2RXFRV2JUaHNWbHM0ZXRxRzRldXJnbDdBd3lWSkpkM1Ffb3JkY1RMUVcwQ18yZ2lZTXM5WdIBwgFBVV95cUxOMl9zX2dSVDJQeVdiaDR1YzhuektlLXRPOGFXaHlpbVMtMXRpREYwZ2tSX25xek5fNzEyZGxNOEl3MWk0enQ1LTFCUUw2ZlE0U2U5dGxjYnc5Z0NQTnBfOWFBSW8weUR4STNXQUc5cnZUdlpSRWNPTzM1cWUyU2NjMmx2MGRCSjBtMm9Za1VxdC04d21pNFRlY1gtLTJkRlhIeE1oRmZFTDE0MnZzbWdNTms3VDR4LWtuSkhTVFZpY096QQ?oc=5",
+    "fonte": "Valor Econômico",
+    "data": "2026-12-07T20:25:41.000Z"
+   },
+   {
+    "titulo": "Brasil e China: O potencial de cooperação na Saúde",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQREZlbzdnTjRXZEI0ODRONmVPQ184VHlhcVo3NXpKNlhJMVBhc2ZaVXU2TEdVa3R0V3EwazR6OVZsMF9IU3lZTll2ZlBtVHRqSkpEMlBMTTNvT1FiZnlPTFNlN0hHV0Y1MEdTUGZtVlpyY1NXcFg4bnVwMzlEZ1puYW1UeTdEOUtxOHFuM0ZMakxRZlJCMDgtZg?oc=5",
     "fonte": "Outras Palavras",
-    "data": "2026-12-05T12:47:39.000Z"
+    "data": "2026-12-07T19:57:01.000Z"
+   },
+   {
+    "titulo": "Cuba e Brasil buscam expandir a cooperação nas áreas de saúde, ciência e inovação",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQTBLWE1CWk1ucHRLT3RMX0FoTFZIQ2U5cHBibk5WSDR6VW1va2hnQ3hzeTFVcDZfT3lyM0RYUjRId2RQZXZuNnhYazFQTERjbm9YWENpQ0xWSUwteXBDWTVTS1BMMXV1M0JqQnR1VFhidGlGUHZCNXFPS3M3VVk4T01VTHNWUW54ZlYxX1JXelpJN0pSRDlrb1czVGdsTFdqY1JNWnEwVDJWbk9URVFMRS0zaXh1Z0ZC?oc=5",
+    "fonte": "Granma",
+    "data": "2026-12-07T19:44:01.000Z"
+   },
+   {
+    "titulo": "Em viagem a Cuba, Padilha busca ampliar parcerias em saúde, pesquisa e tecnologia",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNR1FjYTA0cmZpa1lSS0tpeUtPYTE5SGtvSTIyT1cwWDN6eHZKVGtSVFdCOXVZcjZYdTlsX3FuVUxlY05ybVVyVkJSNEpJZkRPbFpQWmJHVVZ6VjhTbUlXQ1dWWnhuaXlfMDNfQklIWTlRZzhZdlYxYWN6MTNsLWRMSnBSc3lBOS03X2hwSkR6cTRpdGp3ZmhHdXo0bHpCang1MG5LMmJ2czBMRVU4S0pDZUtvaDZTQ0N4U3hoQWpXUi1EVlE?oc=5",
+    "fonte": "Opera Mundi",
+    "data": "2026-12-07T19:40:16.000Z"
+   },
+   {
+    "titulo": "Porto Alegre sedia o maior congresso de saúde pública do país até quarta-feira",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVHNJRFVMQlFaU3ZQV1ZFaHBHVmVQeFU1OFpzRENqNWN5alA3UlROcDRVdnA0M2NfeTZEM21JU3p0V2hTVERfOVVjSWpocTQ0SGMwWU5WSDFndGE3ZVoyYW1wNUVkYUcxYzlDTHpwN2xpQ2h4bmdPcTJOdC1vWnpjTkdGY0hIeEszSTk2R09aT2x5eVRjS2FvdjB0ZUFMcEh2b2xfMXNSM1pkTE9UMC1ZU3JDa3pqVzlr?oc=5",
+    "fonte": "Prefeitura de Porto Alegre",
+    "data": "2026-12-07T19:31:35.000Z"
+   },
+   {
+    "titulo": "Roberta Acioly leva ao Senado a defesa das mulheres, da saúde pública e de Roraima",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQWNkRkl4aDNWQ0poeE9ZbkJ2UEdQc1dEa2xETUdqbWowTWNoU2Rnby1yM0hQcVdXY3VZemVYS0pzRnFZWUV1OVRycVRTckNyeFkwWFJRX1dTNEtVbmZFcWt3MHdZcVFBM0xBbl9fc1YzYTVia0hwbG0taGoxanBoWW4weXcwMUFCeVJncVRDbkZNVWNK?oc=5",
+    "fonte": "Republicanos 10",
+    "data": "2026-12-07T19:19:24.000Z"
+   },
+   {
+    "titulo": "Ministério da Saúde reconhece 21 experiências inovadoras na atenção primária",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOU4wZWctSUZwT1ZwdVRFeFVfRGlXcmdQT0hRMnZETE56Y1FGaFZpYjMxNHBtY3drMS15dUFKZEowNk54WTllaUlaOUhvRjJRa19FZVhRdExzVG9BT19qX2NhTmhmdF9PS2VENThnem5TOTliUEJ3LUxFSmV0TkkyUEZ0Zjhmcm00LVNpU0M3elNpN1JkdVdNbWp2VGh4ZTgzdVJvaWNJSQ?oc=5",
+    "fonte": "plantaonews.com.br",
+    "data": "2026-12-07T19:07:00.000Z"
+   },
+   {
+    "titulo": "Casos graves de Covid-19 sobem em 10 estados e no DF",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTGw3eXVYcVZ6MXdnZkdMb1otTG5HT2tDb2NXTXYxclZJVXhiYnJoUFZJeUxKQ0hlcmRTNDgzYW9tbkp2Y01XUWlDUXlrUl9EeWNxekszMUljYjZwZGhySDg4dWwyN0Y4SlpNamlmNkc0WjQxdkNMN2JsMTZtNU1md3hPMlE5blRJNGw0UTJTN1VRcXJWYThfX3QtRmRoQS16WVE?oc=5",
+    "fonte": "TV Sim Brasil",
+    "data": "2026-12-07T16:51:55.000Z"
+   },
+   {
+    "titulo": "Brasil institui Dia Nacional do Autocuidado e fortalece o reconhecimento do tema na saúde pública",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPX1R5Wjl2YXM0YnFBeExqQXdVWkpBazBiMWJ1dEhRRmNaTkllRjNZMGszRkNOQ0NIUGhMOUJVSjZGWEJQRUVfY25Md0dOQzN6a2xSaHJaNk9JTERPMXY0M2VNOHJqblpyd2dxVzhaY2dib09TcTV3NUYwbFZ1MVJnSzhTYlFndw?oc=5",
+    "fonte": "GuairaNews",
+    "data": "2026-12-07T15:55:19.000Z"
    }
   ],
   "seguranca": [
+   {
+    "titulo": "PEC da Segurança Pública é bem-vinda, mas requer mudança cultural",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQmpaZ2hHWWNhMWFHZFJhUl9NNWt2bEFjdndfY1lJUHhRY2pScGo2cjZ4Zy0zTko5LXdRQnFkel9GZW5vdHR4VXUwX3RBTElZR2Rlcm10UnhPOEpOUHhYNDdGODlFRk12cTdCaHJjX1VxdzQzNnlITFVtaTR3V09aczlOUVNNQUN3OHZYN3RJWVBiMm43cWNCYTQ2ZlRzdEIy?oc=5",
+    "fonte": "Consultor Jurídico",
+    "data": "2026-12-07T23:19:19.000Z"
+   },
+   {
+    "titulo": "SP realiza primeira entrega da Medalha do Mérito da Controladoria-Geral do Estado",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQODJOczdpQXpiTF80LXlOd2kzSkEtY3FIQzRCWHdlS2tibm1JdjZ5XzFWT1JPejkyVlltS29sdzdhV0tPTjRJSjdsS3ZNZ3haOU1ETEJDODRNdjljNFhkaDR4TVpYNlVmLVByUERBMVF3WnBmUUwxeXAzLTVCc0N4T0pHRW9TM3dQS2RuSUxlNmVweVVSWC04TmNCcVl0U216VmpZMkN4VFBPWjllekRzZFhtdGQ5STQzOGo0eWlsaw?oc=5",
+    "fonte": "www.agenciasp.sp.gov.br",
+    "data": "2026-12-07T21:29:15.000Z"
+   },
+   {
+    "titulo": "Medida provisória recria Ministério da Segurança Pública",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPb1pHZXNBWGllbjNmbUcwMTlRY1pTNlplV2tXVkxnWVcya3ZQYmJXNkxHcTVoVlJUeW5BcnBMRnljQm1weE9oUEFGYWxLb3l0WmxodXdNaGtzbzRZaWdXeW51V2NWMUdlOHhONTQwZFYtVndzcmoxWG5taEluMVg3Q09TRWV4bmI4RklMc3Y2VFlOS28wam9QbVVPWV9aRHJyamg4?oc=5",
+    "fonte": "BOM DIA SOROCABA",
+    "data": "2026-12-07T20:33:00.000Z"
+   },
+   {
+    "titulo": "Fórum sobre Drones e Geointeligência na Segurança e Defesa acontece na DroneShow e MundoGEO Connect 2027",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTlh3a0VxME81NXc0a2Q4aG1MNEFqQ3RQdHdwbVhVVUd0V05zYTdoR0lVb3FRTnpSM2dKdGRReWo3dDlMakViWndQcF9xZm1VTXhhNmctVU1xQU9DMnY1N2lfaEVIN2wySG03bVN0ZF9XcFZRd0ctd1dYekZVc2otalVsTDRyTmhoODJZb1VRX3pZX3RtcGNwMmpBU1gtZ3BORjZoQ0ZKVE0tY0RGSHRqdVY3cjBkbElSdm1oVExfdzk1dHZQckdCbFZxdDhBOV9YVEJv0gHYAUFVX3lxTFBRVXRaRExDbGFDQXJXWVItVFBvTlExVXgtb0NJUzI1SzJTYTViWFljS1lEXzdFZXVlQm52emg1c1lYNF96NmFPeUFqUFBMYmIxMTlqWUsyM3NFX1ZFUkhOVVFRQjBRN2hUUEp0WEpVS3A2TkdFUkVfMVh5UDN3czBkcmFQRUJZTUlYRF9LZ2VyWjhrUzN0YnhaanFVTV9RNkZGV2VJLXJuT1NuZUtDQzI2UDEyZnlpRWVsQkdHUXZqMHpYYVMxNFl2T3lxV3ZXLTRnTFl3dFktUA?oc=5",
+    "fonte": "MundoGEO",
+    "data": "2026-12-07T20:04:00.000Z"
+   },
+   {
+    "titulo": "Alckmin e o desafio de uma nova segurança pública no Brasil",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS0tLQV91aTF6cTR2VHkyMnNvU1RIbkxuQUNlLWlRZGVzUUJ3dm1zM3Z3WHBva1hhd0RfMHB4dVlmRUF3cUhGamJTQkZfU0kxc1pxQk54eDhLb2g1b1hlaVdmT0thNWYyX0ZNS05YUjBibk9WSm80bDBNMHk4bW5KT2JWVGdGdUdEckF4ZmtnSjhsaWhMcjcyZTBmbEdwRVhrWmFXMEpfWnQ1Wjg?oc=5",
+    "fonte": "JOTA Info",
+    "data": "2026-12-07T15:00:34.000Z"
+   },
+   {
+    "titulo": "Roubos recuam 36,2% desde 2023 e atingem menor índice histórico na capital",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQV2E3MzNpSEVNY1JnOHhjc0lQNFZkMElaR3VvWkhnZUIyVXVhajRWVEV0cE5tRTlZTF9keXpsQkxLczRTQmRxQ2FnNW8tS0NUcTQ3WGo3bUhDOHg1aWFfOEN2MWpXY2lJR3dyLWpINGRFaVFiNi14d2xxekQxbVFPbHJqNUU1d0RabWllVXFzWlk4bE5TdnZSWjJpaHdNWmJaTTRIa2hsZE1UQmhVOVFqVjBfcG1rbVVyOGYtV2ZtREZhODMt?oc=5",
+    "fonte": "Prefeitura de São Paulo",
+    "data": "2026-12-07T14:10:55.000Z"
+   },
    {
     "titulo": "Em SP, Alckmin usou métodos atacados pelo PT para conter escalada de crimes",
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQb19ORGJ0M1k0QU1tcmpfNTloM29IZnpYcmV4dk1tcjBwOUtMNmVSemtpTndtaEl5RGFPZkIyZVgydmxBWk5CR2NIc0FxbVJBUEVYZDJyeWpGbUV4WW1QSEVaZWF6N0ZmSkIxeWVGT3FPNDZtTThQSmROc0oyZFVrVmZVaXk1dzl4eWRJd3hmMTZtcFo3SkZiZXZCM1BIR3lFQXptYXRYUlFJZnIxNWFvekJkTWQ0Rkc3TWp3SHJLNHM3b1VTS0ozN3hINA?oc=5",
     "fonte": "UOL Notícias",
     "data": "2026-12-07T08:30:00.000Z"
+   },
+   {
+    "titulo": "SEGURANÇA PÚBLICA NO BRASIL: O CRIME NÃO TERMINA COM A FUGA OU A PRISÃO DO BANDIDO",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTWxDY2hBeUQtODdTMF9FLUlCZVRTbXJVQnRRZFBXS3lzZHFWMjF2di15R1VrUjlkYmJJYlNhYVE4bVNuQkZpWUtSZFhSMDAwQTFaWW05WGc1VWFZZjRFQV9MNUg5YndPNEZZcEpkZEtvOWpVTVlfSjR2aWVfSHB6Zkk3M0xfX1g5M1owMDBSSjdpZWt0QUdUS3hNY2pzV0NTY0p2VTZJMDk3dVY3WVJSTGJ5VzZ4NWczZ1ZnSW9VZDJQSndkcmNuVDZBVdIBywFBVV95cUxQNG9VLXc3SVRBNzh6Y0Y5VEpfX05OUDlmb29saU9OTDRmVVVmSWlGQzVLOUZNUDhjWXEzYVF0Vl9yQjZrYzNuZldtVjhHMXBROE1HcVlrOS1reU9HMU9UejZucHN2R0k0QkNOSUZINldrS3RDLVcxZk9maXFzUGE4d0phVkgtQVotY3FJVzlUaTFmYm5FVjB0LV9RRndqV3lORHNWT2E4QkJhdF9ua1Z1YUkzcUxMa1lFSWFBWUsyT29KM2kycGxOLWVDVQ?oc=5",
+    "fonte": "Correio de Corumbá",
+    "data": "2026-12-06T16:07:00.000Z"
    },
    {
     "titulo": "São Paulo registra queda nos índices de criminalidade no Centro e na região da antiga Cracolândia em 2026",
@@ -107,16 +149,16 @@
     "data": "2026-12-06T13:03:15.000Z"
    },
    {
+    "titulo": "Operações na Baixada Santista deixaram trauma duradouro, diz estudo",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZFUwcDd1M0V6ZTFOZ3I5MHhwRWV3UTNtS0JEbjRpX1RrZzBPYjAxTDVTUzB4ZEVLSEw1dzFCUHpQZDdZSzBpTDJWTkIzUERBbm9KZl95QUluU0lhZlh4V2Q1S2QybmpTNTltM1YwS09IQ0pYYUFTZUdRVmZ1d2RveVoxVm13cjd0d1ljbXd0VG9sM2wxanpIMGhGSkcyamJFNTlIVkpnTjhjdzdfeXhVekdTU1hzYkx4UzZtYlR2NG5sbk9pbVNYNkRjWkk?oc=5",
+    "fonte": "Agência Brasil",
+    "data": "2026-12-05T11:43:00.000Z"
+   },
+   {
     "titulo": "Polícia de SP resgata mulher vítima de violência doméstica após sequestro em Carapicuíba",
     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWnk1NVZLdEx3Z3lCVFUzVkRhNFphTGVFV1FiekRCc2VYTmVNVkFUQVZEWHFGYW1oSTZFcEUwTnF3ZXRBb3JnODlyblpsTUFPN3hRVEIwN01kVjdWQk9uay1sNXpCOEdEYUhDYlVuTXJtVHIxVExZOU1zYlZLSXNvbEpfT3RBaTViUVJIN0JULTItLUpCUkVjb1RqODhTbF9LU2xuTWtlSmZFNkhudENfNzV1ZC13MFF1NHJ2Y3R6NnZUNFp4X0E?oc=5",
     "fonte": "www.agenciasp.sp.gov.br",
     "data": "2026-12-05T06:50:08.000Z"
-   },
-   {
-    "titulo": "Polícia Civil realiza operação contra assaltos na Zona Oeste de São Paulo",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNN0IxTl9HcTlsaHZoc0NPMkhleEZVN2RpLTFqSkZMV1ZLVjZ3REwtT2VJZnVhclJKVzVrRW9QTFJPekpzX3JBVm9yZHRXNUI0MDk4Q0o3S1RlcjdlLUw5V2kyeE5WSWhHYjNLYW5UNGhPbU1iUHg3VmpfUHQ2bGlQcV9OMk1vb3NKeF9YRDA1MnVSTEdNZXh0VEVYUUtoVjhuNWl0NlJjLVUzdjlzaDZza1A1cm9JM1h0SnR4SFViNFluZw?oc=5",
-    "fonte": "www.agenciasp.sp.gov.br",
-    "data": "2026-12-05T06:24:06.000Z"
    },
    {
     "titulo": "Polícia Civil de SP prende cinco sequestradores de motoristas",
@@ -125,10 +167,10 @@
     "data": "2026-12-05T05:58:46.000Z"
    },
    {
-    "titulo": "Vigilante é morto por PM após ser rendido por homem armado em SP",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQamRnb3EtSzZfR0paRFlqMkh0V2JOVzUweXFmUjUxLWUxUWlFZUZjUDJWZm9yc3d3ajFlckJNdU5xY0tHYmdXM0NSdGwtMGVtWkJuWHlFZGVEbWd0SXFhSjNKbEdrWFhpTUJpc1I5SUw5WVNOaE1FT0hubEYyS3JRcHJhclRMbkt2eG1icmpZaTRpS1M1d1A3UDFXbTE1VEVHLUFTSDFFVW5VUGl6WlJqZWgxUQ?oc=5",
-    "fonte": "Agência Brasil",
-    "data": "2026-12-04T23:58:00.000Z"
+    "titulo": "PM encontra drogas ensacadas com lacres da Polícia Científica em esgoto de imóvel em São Paulo",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOV0l4bXZmQjVNZkVnRzFUbEM5cDh1Z0dkQy1uc1RKUWV6V09USXRRTU8yY0Q0T2ZwS2lTd3ZZa2s3OGs5TG9fcFFlV3EwVkhhRm5xaklhcXNEaVZWVEgzZUE0S1RBNTBaVXM2VjFVZDlaZE1DaGxpQjZCUDU1WDMzM2dmU0lfREpEM1ZMaVBHa2VFZVdsSFNmTVdOWTI4TjBkTF9OQ3dOVVRubWMxVEV1Q2ktOWxpSXV6a2F0TjBCWjcyUU9sbXQwNnZ0YW1IaXBrYUlpblQ1RUNuQXJxcFdSMFp3?oc=5",
+    "fonte": "Folha de S.Paulo",
+    "data": "2026-12-04T23:03:00.000Z"
    },
    {
     "titulo": "Polícia Militar utiliza helicóptero Águia para resgatar praticante de parapente em São Pedro",
@@ -141,324 +183,282 @@
     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPWGplY3VoamswcHJ5OUZ0WHJ0WkdxdUJ0VnpyNjJ4R2s2Vk0zNzZKUUNNdWppRXhiczFWeG96djM1OERuZ0R6R0czaFRLUnRSSGtqakl3Y1Z1WXRoeGVhTTFhMTJoWnpkZTE1NVgwbkdlcEFLOGJKUmNXbzF2WEs3bDRrcy1iQTNwbUlsQjBUM0hlMFBlRFo5Z0VscnpvSFppWTdfVWYwWS15dl84NUxVTUFuUE1CU2dBcGpnNmludTh6d2tTVjl1LUYxZlFER3FfZHhGWGp0NGN0R3BPQmlxN0VTRHUta0NnTXhSZWZB?oc=5",
     "fonte": "agenciasp.sp.gov.br",
     "data": "2026-12-04T22:19:15.000Z"
-   },
-   {
-    "titulo": "Detran-SP apresenta novo ciclo de modernização com entregas em atendimento digital, frota, monitoramento e segurança dos sistemas",
-    "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQMUNfVmxjSUpLOEhjejJ4MWY2SzVIMWNleVExcUs0X0lHNElmbnF5cnozWWxXZDI5TmtRUTdMclFtWkQ5MkEzTXh2QkNqdUo2X29hOTlGX1RlUFhOUUJLcmE2c0N5eDQtdFYxSW9zdHR5YTBrRThxek9GWXNCeHRMNVlSa09TMWhTa2lqRzFSdHZKWXZCbkJhRTJWcTRrTWk3dzl3MldCTUxEV013ejU0d2VOY3NQU1oyVDdvNll5V09YZ0gzWEVFaXhpWHVQTG5YQXJpdFpGS1BLTE1EM3V4UHJucUtpLXl0WlJuN1dnWW02Q2hsYlBscHkzYTRxSFAxcHMxaTlja2E1dWl0M0ZV?oc=5",
-    "fonte": "agenciasp.sp.gov.br",
-    "data": "2026-12-04T22:18:11.000Z"
-   },
-   {
-    "titulo": "SuperAção SP reforça atendimento porta a porta com 98 novos profissionais em 25 municípios",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRFNqelJQQ3VoOHNmbElhOHFSQmp5ajJpbGJtMmdLV2ZiUV9XaHpyN08xZzBXWTlFRldCNkRvQ3pIekdtc0lKUDZKU191cmw4XzY0OVl6cURQUTVHeVdEYnRiM3FVeGpYdnU2X0Ytb1ZSWmluUXhrMFEycnJXV2RNTVVDTy1SWGJQc3dBM2JkODdhUkJFMDdYQmN0SEswZzVkRi1EWmZzVXdZUzdubVh2dWxzZnNialBOYkk2SlQ5ZDN2eGlaMklES3BiR1JsaWF0cDY0?oc=5",
-    "fonte": "agenciasp.sp.gov.br",
-    "data": "2026-12-04T20:27:26.000Z"
-   },
-   {
-    "titulo": "Bombeiros levam prevenção de acidentes e primeiros socorros a escolas de SP e alcançam mais de 500 mil alunos desde 2023",
-    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQZF9rVVIzYzQ5ZU5BWHR2MVExOFlTQzI4UTRSWi10cDdodi0zSk9Cbmd5WFZwZWpNdHFZM3JGZU01WHd0UWVtbW43Wkt0cmRBTGlqeHA4cXY4VmhTblRqWEhUZV9JSnFTQjJmdGpVZjBNSnV3MElVS1hqRm9YWTVUaHV0aUpaR0FBWk1nY2lqQXFHS1haMGdzSXZqUGRxQk5QaVVJYmgwZ1RLOF84WnllYmctenlXWGVTWTg5dnhrWkp2ZzZQZjFJT0xreDZ1NG1xMzB4ZHVENDBvcTI0WHZFVU5HRlVwTjRYbVFoWGtPWWx2akJROHdqdTVlTUh5d0dR?oc=5",
-    "fonte": "agenciasp.sp.gov.br",
-    "data": "2026-12-04T17:49:25.000Z"
-   },
-   {
-    "titulo": "Alckmin assume Segurança Pública e revive histórico de enfrentamento ao PCC",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcU1aQjc2RDVpRmNyMzZ3SndULXQ4dlpQZzkwUGh2dHAzajRCQUgyYjdCajlXNHozUG9pNDNCM2EzeWREdEhuTVE0R2Z4SWVjcEdMUmlvVl83ZXp6ZEtLQkN6U0d2WG9rRkRmeUVoa0M3bXJ0TkM3RXMtS1BybGpMcGpkd0FoTlkweUFMODZRaGM1M29yTFVRTUJ5VTIwU3VlN3F1YzdSdWFwUS0wUTJxSU1la2lpa2FGVmJDSDdTbw?oc=5",
-    "fonte": "Gazeta do Povo",
-    "data": "2026-12-04T16:46:00.000Z"
-   },
-   {
-    "titulo": "A ciência pela Justiça: perícia de SP realiza mais de 123 mil exames em locais de crime em 2026",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNeVdmb3RuSmE4QUMtU2tNS3N4MWVSRHR5RW5BcEk4NU81a3J0N3VEVk9xa0Z5d0x6U2I3YmwyaldUdG5xWUFGcVBxWGhibzBIOTltRDRmNG9IcjZOR2poNjhOVXBlMmJFT05DMm94c1p4QjlUaDRWTEdCYnJubElUS1BlQ2l0bW1FckV4VkhqWmpIQ0ktSWJxaHllU2lTeXJ0ejF1NFJCbWRRYS0zWFpwbmVzSmZPdmlhWTBqajlvUFJVa0M2OUlaX3p1eWFMZWlBWmxJSlFHd0lGOXJOZ2c?oc=5",
-    "fonte": "agenciasp.sp.gov.br",
-    "data": "2026-12-04T14:05:39.000Z"
-   },
-   {
-    "titulo": "FICCO/SP apreende mais de 1,2 tonelada de maconha e prende duas pessoas — Polícia Federal",
-    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWlc5aUh1STJ3VURzaHpkS3B4NmVVclFfc1ZWSFc1dHVXdDZpdlplb0N5YmFxeFIxVDRkMmpBMDA5NXV4cmk0N01nbmhPT3NHSzFyb25UM3JSYXUzTUhsNVFZTjRXbG5FRGpHLVNNeGpFTDNSNXZTX0l1MmpPeno1Uldacmpud0Fqc0dUZ3pCNHF3WWs2bFNsRlFyU0ZfWWtna0FwUkh4V3RteFgxTmItdE5Kc1BPRWhtcXVrNnRVZVFRWXAyM0l5WXQwUjhlemtQVFJJSTNKU2ptcGpZYXk3WQ?oc=5",
-    "fonte": "Governo Federal",
-    "data": "2026-12-04T14:05:00.000Z"
-   },
-   {
-    "titulo": "Dupla é presa com 1,2 tonelada de maconha escondida em carga de móveis no interior de SP",
-    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORGM0WHduZWZXV1RPU1llX3RPcWhTMFd1WGVoZkVnejBSRU05S1VNbkVTVEd0X2pOS2VETTc2amR5R2tZN1lneGp2ZWlpVDlXVDd3T3lyUXlTREJMcG9OZ19VUjlfOWV6QUlEMFQtbEZabjdRTWQtV2hlUnFyUGtHYk83LUFCd3J6aXZ0R2E2VER1cXk3Ny1MOHZvSDJsWDltUS1HTzI0M1JIMDlBY2xrY0wxUS15TkdCYmU4NXZXdU00TlhCWS1JZklOaGhJcmJlNHpqRQ?oc=5",
-    "fonte": "agenciasp.sp.gov.br",
-    "data": "2026-12-04T13:17:29.000Z"
    }
   ],
   "economia": [
    {
-    "titulo": "Presente na final da Copa do Brasil, Celina Leão destaca impacto de grandes eventos esportivos para o turismo e a economia",
-    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNRnJtTjdxWFhtMFJjRHpiS0RtQkhfZDRuNWNiOEpCTXJucTQzMXBtMDNUY3JJYTk3Y3A1UTVzQU9iWmZfU3k4LUVDQnY2cDBTQUhtV3dmNVQwOVFTUXI3V1d3Z3ZyV2ZrRHhIXzVPVC03Z3RNVkFnSTJ6UHZkbmtVbGZHbkJEU1hfdGdQNEw1REpURmk3VjRrYnRlOVRJOWlyZEV4dW5RdlRVaVRhdEdmWkRkRHV4SnJBcUgzSFBOVmFxT0lTUkJESzEwVlB2Wm9KZ1hsTDRBalVsZWdrLXk0RE50S3pzQ2lHbzdjeEJn?oc=5",
-    "fonte": "Agência Brasília",
-    "data": "2026-12-06T22:46:00.000Z"
+    "titulo": "Pacote de ajuste fiscal de Lula: produtores rurais ricos, bancos e Big Techs vão pagar mais impostos; entenda as medidas",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5YVFpGX2o4RWQ2UW1TQXJUTWZtLWFLc09rSUJzTkEyQmgxX0tHN0pDQW5aWTJnRDRIQzBQekJ6cFd6YzFuRG45eGNYM29NY0NoVUNqeldNZlRCTEhaN2s3cVd4VdIBaEFVX3lxTE1PV1NfNGg2RkpWeHRtSnNRSnJWNUh5UGxybDZXZ3U5T3FVam5OUkJUcUdHQWNPVFVfdlBLNUtKUmQ1bzdKaFVodGR1TnhNMUItemhRanJTcXNjQ2tnaUplOXdXWDVnaG5k?oc=5",
+    "fonte": "BBC",
+    "data": "2026-12-08T00:55:13.000Z"
    },
    {
-    "titulo": "Com foco na economia, Lula diz que fará deste o “melhor mandato”",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNelVOeVBGb2E4cXk2cVEybE9jUmRFUG9ieklsMk40eTJYbl81cURDS04wYnRuSEIwVUxZaFhzRllPR1l1UjhfX1lKQmM5bzNRZTVKTDFoR1pydXllX2pia1FNalF1NXlBNXU4Tm5tM1NCdEZDQTA0VV9Heko2X2dMV1VTNUdhaEtqWVI0dVB5cDRhWnBQS0twSl9xc0xwSW5wQV9kaDcyV0lsX3N1YjBYNEF1U3RudlI0U05F?oc=5",
+    "titulo": "Pix bate recorde e supera 330 milhões de transações em um dia",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcWpEWFRjLWZxMmN6QzFyVTE5d25Rd0phdEstRmlZQWY5RVhiTHctd0pDTm9uMDlQUmsybDZlOE5fOC1ScFB5R1pPcEFTTHZOQlBCX2htbW45N3FQUkJ3S2lDWUlzX29hMnZIcXJQTWZXc1NqWkwwSHhmZmtxTFd3SjhTa2JPcnB5aG5MZm5rOHpsdFFSUTJXVy1tcThsM2Fra3FvcGJFR0xqa1o0cWxWS0lxNmVfVFBjeE5r?oc=5",
     "fonte": "Agência Brasil",
-    "data": "2026-12-06T17:27:00.000Z"
+    "data": "2026-12-07T23:52:00.000Z"
    },
    {
-    "titulo": "Análise | Brasil segue atrás da economia mundial, segundo a OCDE",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONDFnX3AwMnByNkpaRkhyY2dJSDZpRWFJUFdpOW91SjF2OUF5Mlp6MUFLOVFLbm9LX29wN0tiR1NUYzJFU3pZUjVfNVBkZFp6TV9ZOEItR3diVTdjcmdHTVdBUXZFN0Z5aXg2REN2LTBweV9BQXVrMXpKRC0zaWp6Si1WWXQtQnJEcmlsUzBsQW9JQQ?oc=5",
-    "fonte": "Estadão",
-    "data": "2026-12-06T16:28:40.000Z"
+    "titulo": "Canadá está interessado em acordo comercial com Brasil ou com Mercosul, diz primeiro-ministro",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPaGQycW9FcEFhTkVXeHFQUnNUTEhpbWx6Wkp5RDlWVnRoVG4yZzNFU0xJM1g5ZzUwV2Z3RW5Jc3RUaEYyblY0Tlc0X1NSTFItS1pnU2h0cGUzeHhnODlwVzVBREtIblJKUkZvaVZ0SWk4NHRkSXgwWFMzWWdkMWJ0OG9FMGVpanBJZy1lWXRUQ3dYTnVUUWxqbmdVandMdmgxWHpKRzYtNktiRzh3UHdXYjhsWHBxbUlhYU9zQUdtYnhpTkV3SU9DV1Z1MVNNckUyZjh6bndja3RoYzdV?oc=5",
+    "fonte": "Folha de S.Paulo",
+    "data": "2026-12-07T23:30:00.000Z"
    },
    {
-    "titulo": "Produtores de Rondônia defendem ferrovia para aumentar exportações",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQzgtc3k5bnhYU0dha1lxckpNdWZlYnU0QmRaX0xUSkpTcW1PYXMydTMtdGxVR3BlMmpla0hUQ3B6OER2SlZnRHpTNnhxZU5CRFFIQU50Tzl5SE9UWE9CblFraUd3NTBMUHoxN0ZfV2hianB4SVVvbHZHR2tWNFcwd2dpMExRNmF6Q2diM1dobTBTZjV4T1B6SzRSTmtZVnE5R1ZOeFhwRzZkaXlUa1RuZkxXUFlQblp3dlRMeGU1S2M?oc=5",
+    "titulo": "Big techs concentram poder e ameaçam democracia, diz relatório",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNak5PZzZsQ0pkbnBNajUwR21SU21wSjdrX1c1dXkyZlpncndrZzB3WDkxdjZEMXR5UDV6Ry1YYjcyZzVDTndBUElhOUtPSS1UVVBaQXpsam5QcDBLMVA0N3RiNjFCckdfTmdqSEdOMFpiRDB0Q1kxQ3BydTFNYkJuWnlOX0JBU3R1Q0xTNHh6Mmx3Q2VGQTZoRVJ2Nkdxc3lDdndsTUw1a01yZEZpWGNic0FDSUpjQmJhREow?oc=5",
     "fonte": "Agência Brasil",
-    "data": "2026-12-06T12:26:00.000Z"
+    "data": "2026-12-07T22:49:00.000Z"
    },
    {
-    "titulo": "Corazul cancela as saídas de cruzeiros no Brasil na temporada 2026/2027",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTzVGbmd6TVU1RXdoMHhvSjUtNUhseG0wNDNiai1pMkJlSzlFZnpQYk9UVTh3OXBoTmZnQi01Tk5xVnhmRE5hQU9SWnNLRm00NEZfYU1meFhuTmFYMWlEOWtzMUJNTzZRMXlXeWNpbUdiSUluc1ptZzdMd0w0eHAydHp1R1c?oc=5",
-    "fonte": "UOL Economia",
-    "data": "2026-12-05T19:13:54.000Z"
-   },
-   {
-    "titulo": "Corrida pela IA pode encarecer dólar e prolongar juros altos no Brasil",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUFc5Wl9jaEhKRjIzVEhTb3BMTGNBWmlHczcxU0I2U1BGdm9iODl5a2l1LXI0bW9EdkhCeUZ3cGduZHdfeGJhMVZha1FhZlpIODVoOEN0QTZLYkFtR2M0cUFET3hZRDRMRkZRMk9qNWVnTG5mVDQtRVpkYkpLYkNwOFVzV2lxY2NGT01KbnVTZVhyeHNmTEdyY21zbGw0bjhLYUtJYVhSMDRlaGdJVFlBS3ZpaFVnRXJXRll6SEVvMktTZHVUMXFvZ1pB?oc=5",
-    "fonte": "UOL Economia",
-    "data": "2026-12-05T13:30:00.000Z"
-   },
-   {
-    "titulo": "Berço da futura Transoceânica, Ilhéus já sente impactos do projeto",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSlZSRUxodW4ycDM0TnBYQ3d3eEhiT3dTRUMzcXVBQzYwWHJYdFB4N2JQblVOVG5qRHIxbjVrbE1IS1FLQ3BiT1FGUUtFd2txSGQwdlRacGhwU1VWQW55dENXTTQwUTl2OHpJMTdVckVCNEhIMGJtZl94LTltNjFubkxSdkUwZHRpd2dNaFlRLU1MbWV1eHZ1Y0xReHZBSENISlVELW1uX2dNdjZjUDRubXZfY09QMlFOemYyN2pwLVY?oc=5",
+    "titulo": "Dólar tem leve queda e cai 0,24% com reação a pacote fiscal",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZm1mdjNhRU0wYy1DN2l3SF80RkY4M1NDd2JCdmlpTGlQSG1tYllzNjY3bzJja2xaRnNHSzRrSGloUkxxbl9GX1IwMDNVRFlIQ3B2MklNb0x0VG03MzJLRXFOS1gtblJoSW04UlZXYVc1SEhodF9WTmRrNVpqSWZBelU4WlFRdEY1WmNZOXhwZlk5eUpsNVo1MTNra0ViVHlWNzRKbEJB?oc=5",
     "fonte": "Agência Brasil",
-    "data": "2026-12-05T12:57:00.000Z"
+    "data": "2026-12-07T22:34:00.000Z"
    },
    {
-    "titulo": "Do Peru à Bahia, ferrovia Transoceânica poderá fortalecer exportações",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVkVWaFhkQmZoanU2Q3JWR0d0RE90ekRvUFVPY0JsbEE0NTRZb2VqR3REYWJ5RXU3TTIwMmQtS2I2SlRXOXJIWjNwREU4LUJkLURLSWlhVHlYV19aSEZ0SjV2dmxzd2xXTEFoR0FmX05WWncwRW1ncC1idk9nWGpkbkZrbkh1dmZ4ei1Ia0N6MlFCRU55WDBvdHJTU2NCVlo3aURzLTBWSXN4YkNmR0NxdXpzaktVSXVSd3NyajAwLWtvZw?oc=5",
+    "titulo": "Pacote fiscal prevê fundo para investimentos com economia de recursos",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTUM3TGpwVzhhVkJ0SzBYUE94NjNIczVZU2sxYmhXMHdsdW9nUnJzN2M4UEZsVTljX0s4bXY0MWRURGEwa0k4SG9CWXQ2dmFsSlBBMHhlUGgtVF9jVGpnck9ZazlsVklITVAwTFN2MEhMTkhrMzRnV1dEY3lYTFMtNkoyOFdNZERRam1lcDJVVmRCNndlOEJwSHFQX0dKRHNMejhWdHpMSm1jMDJMRFJweG9Ld1dEODlHVVhUSW5TN2pwRzZ6Q1E?oc=5",
     "fonte": "Agência Brasil",
-    "data": "2026-12-05T12:32:00.000Z"
+    "data": "2026-12-07T22:30:00.000Z"
    },
    {
-    "titulo": "O Brasil e a economia do borogodó",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1JS0RtN0kzWlpRTHRYZ0dvVkN4WkV6eERxOU5mUWxkRC15Ymxxam9RZ1VEaFhrRXJ0V2l2WmNWNjhNeWptV0ZIeDhLTTI1Z0hxMFRLVWkxYk5CRGU5?oc=5",
-    "fonte": "Exame",
-    "data": "2026-12-05T11:09:06.000Z"
-   },
-   {
-    "titulo": "Unidade do Mercosul vai além da economia e significa fortalecimento político da América Latina, afirma analista internacional",
-    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQemFPZ2lZX1BsNm9BM3MxR3FJTHhYMFFEQkR0bW5wZnVkaDEyMExqZjRCajZJMER2X185dEY2cDJWN3F6bEc0MmRwSm9wUHBfOWZCM2pOYXJfdk1fRHJmVXpvd2ZrcG1Oblh2NGprN3hmSHRUTEloMVZJU1ZnNVctS3J0WHdUcHF4UGVCczdSNldaYkNWUkNBcTVDRnhXbmNVMXFDOGhuTnpUSVQ5TndFN2dyd3JJT2dFYTBJYmpBMnNWWmJhajRLYk1QRmR3ZVNQZFpvYzJQcHFKTENMWUhKRWZVQ1d2a1BpTDZVeGRpZzBRcmlCMjlZS0dvUHE?oc=5",
-    "fonte": "Brasil de Fato",
-    "data": "2026-12-05T00:56:00.000Z"
-   },
-   {
-    "titulo": "Após proibição das bets, 97% dos apostadores pararam ou reduziram jogo",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeVpBRnFUaE1ReFNYc1B2VEVZV0pvVDlYTV9iZ21HalVrampJY3pTVzRYbFFQUlRPNWlCaFJ5ZVk4NkRMTGxDMHBVMmtyc0VfXzJfMnpkM1hrNUh6X0JUSzl5QmRHYlJQYWN2TmNUaEdNWTdReW9IYXlvXzIzMEVBczJFT3NBajI4Nzg3TWFJRlN3aTlMR2NQUTJQbXRzSVJXRGN2UTZ1WlEydExYMGtTaFg0SHB5NnppNEJ4ZnduQkRmeDlF?oc=5",
+    "titulo": "Fim das bets tem apoio de 67% dos brasileiros, aponta pesquisa",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVHdFVEt0ZXBocFhTSEZhQVRReE1aYVk0a2xNZUdyUG0yMGwtVXBwN3ZlcUtqRWFTMXNqZFBTMXpLeGl4Tk01cFk0WmhMbjFEcWpKSHFPbWJyQXh2Nmh3UWpueXNFbUNFNXd6clJzZ1MtaVA1T0lCdENxazBKTkdUV2lpRzdVWXB2VE1mZjJBcmxQS3g3MlZNbUtJOG9JOS1kSld3NVRrZ0RHb3NNQzNfd0xYd3RNN1c1VFE?oc=5",
     "fonte": "Agência Brasil",
-    "data": "2026-12-04T22:56:00.000Z"
+    "data": "2026-12-07T21:33:00.000Z"
    },
    {
-    "titulo": "Dólar fecha acima de R$ 5,70 e sobe 3,5% na semana",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcExYUmtHNmZzckpOY3lla1luczVNNkdybUctZTFTcW1NdUFYZkdNSE1OVmRibzNCMlB4MGI4ZWJ2TEFrTkJoQ0JZOUt1NDJPNnFkdDhVZHNpWXItUUhYNTVTSFpwa3FZOGJIQk1keGxNNlBOTi1tZTllWkFodllwcXpkSC1fLXdUSElEVmpjN1dqSGpRNE4wdWUxM1Blc2llQkhhbzJnYw?oc=5",
+    "titulo": "Governo prepara cobrança de IOF sobre títulos isentos, como LCI e LCA",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVnkyMFpWOU10SlZXVkthWFVjZ0RDMUl2N2RSdzFhdUdUUUlwMjI0U1NOZV9UTEZENEhxSS05MjVXVjFvTDlxQnBDLWUtU2JvY0tmdkNSRWtYVFRZWDRLUHlpaVB1ekJSN05VbVF6bktub2RzSmVEaVZMVDJqbHZfYjVrM0dyOXd0cFVzRTBSNV9mTkRPZmZoS0JDeHpqb0MtZUxyd09kVHVkb2JheXJBN0FuRi1ocnl4X0FSblZvaW1jZUtx?oc=5",
     "fonte": "Agência Brasil",
-    "data": "2026-12-04T22:43:00.000Z"
+    "data": "2026-12-07T20:49:00.000Z"
    },
    {
-    "titulo": "B3 e Fazenda iniciam estudos para mercado regulado de carbono",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaWpvSV9tZWdKU2VHa3hkaW9ocUF5NXlGTGg1UGc0YWUxQ3N0ajc1bmN4cktqTk12X2JOWWVfRGdzMmJkTkZ2THV6bU9ObVY4T0lnYXdPS3VJbGk3N1ZTbTQ0ZVhOVU9keHBUSTdsMWRjQTU5NVl4ckVFQ3NFQ2dQazQwcFNiSjNLUjBnYXZlMTBqY3I4TUcyN0F4dzlsTERpTGVvZXItLVFlbGxjQXJoVEdadWVBOUJoeDE4?oc=5",
+    "titulo": "Trabuco defende ajustes contínuos e prevê dívida mais barata",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWWdpTVFoSjFHUGdfT2xGLUg4VGhJUmI5MjFINkJGeWswV3BUaXJYMGtQbDFDNHNTT1dUWVN6R2lhSDdDTDJQVGd0Vm9yTWd1QS1oNVVnUUtPWUdkV0M1NXVNM2xUQVpvRWdUeEZHZkxBZkdQdWxETExXdGR0TjY4TEgwMmstXy1TOGRrNTRIeG5zQ3JwUURIQ0RkeDBHeTFEeHJvTmFUUldRblVJa1EzeTB0VDJRcEVvMEE?oc=5",
     "fonte": "Agência Brasil",
-    "data": "2026-12-04T21:49:00.000Z"
+    "data": "2026-12-07T20:37:00.000Z"
    },
    {
-    "titulo": "Goldman Sachs vê Brasil preso na pior combinação para 2027: economia fraca, inflação alta e juros sem cair",
-    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaWx4ZTRKSFd1WEZDanowUmhlOUM1N3lDcTlZN2U2UlF4Q1l0c1ViSnpUVFJHMXFHNlpUWWZteXg1a0FRVlM1enZpYmo5eXlTSmttUTZFeFdQdWVmOUhURFNZdEJpOGFhY2doMlNQSGJSTWF2V3FTVDFOcW43eDhmTVJPTGRVYW5pa3pBemlYb2VLUThha0dsZjVkem1FeVY0ak43cWxnUF9LWTJadXR0bGItVzlQSHZZZTEyTmxOTjlUQmRHVm5NWXJPSzM3M2lfWHF5S21YbWcxeVFzUUlkRlFOYlhRcjA?oc=5",
-    "fonte": "Seu Dinheiro",
-    "data": "2026-12-04T21:10:00.000Z"
+    "titulo": "Pacote fiscal prevê aperto em limite de gastos e tributos a bancos",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdGM4eFhCa3NNdDBrbjNUZ0FxOC1qUlpIcHVFa1BtVWhpZXdUNE8zWlBUX2hKdGJoMUEzc1lFRGlxb0U3cTFZRHlZUlVoUldqdDZPQ0NYUzBGWkZBXzRvb05tVktGQUpodUVpUlF5S2o4OGE4cVhKUnVsS21IUjRVMmdxUXkxVUkwekpzWmxRaU5kcXpWcVNnMzctYlMwem1pSHRseFRkOUhwZjdPNFI4VFpVaE9MTWxxR2VSVUUwaw?oc=5",
+    "fonte": "Agência Brasil",
+    "data": "2026-12-07T19:40:00.000Z"
    },
    {
-    "titulo": "Pesquisador chinês defende ações conjuntas para proteger economia do Brasil e China do tarifaço",
-    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPSVh5RlhoR0ZEVzRoR0NlS1RVX3FfZE1QMDNZN3Flam5IdDFod1NqU29TSm1GNVBtSzRxeHVTb0RJUmctSlBLS21weVprdm9ZZW5BZ0F0NklRVlFOMFpabHdncE13N1RwWDZRX3c1Y0Q1cEU5d0RuRUZUZDRYLUFxdVI5SGpsbmVhZXBZeU56SUFZUDZMdGJyOEZ5Sy1XM2N5NGlpYm5DdTJQeTM0eFp6UDdjQ1JIZ0FZYTJpV2lYVms3UmZzeGNUVkNwUWpfZEVsSldDa0hreGh5TFNxbW02cUMtN1lUREx4Z3FJUXVaS2JFSlhNdEE?oc=5",
-    "fonte": "Jornal do Comércio",
-    "data": "2026-12-04T21:01:31.000Z"
+    "titulo": "Economia prevista pelo governo está superestimada, avalia especialista",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxON0VzYTR4RlFfZkJRTUVMUURiQlVJTVljOEtTekxxb2lsRGJ3d0lZekV3TDF0cWFTV3BaYTlUTER5cFBtQTRydmVyMHhUaURuZlNYdmlab2xZeWRiMWdkNmpRRnRNNkJreDBSZzdBaVAwQ05KOTNENW42Z21kZW1CVGh2TGN0Nm85VkdzazBXR0ExaGJ2d01ERVJoM1A1VnlfWHVFUW5tSTIwMEFTbjVGMExqS1BZSmg1N2Y0Y3NBTTB4NDROMDJJ?oc=5",
+    "fonte": "CNN Brasil",
+    "data": "2026-12-07T19:21:18.000Z"
+   },
+   {
+    "titulo": "Cultura movimenta cadeias produtivas e gera riqueza, diz ministra",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUHJ5b2RoOVFWOS1PUWtpRGVlYUxhVG4wb2wxRURIazd2eE9YdWdDaDd5bXIzNFFoS2JjcVVMclVUWEJNMWtLaHNRdDQ4WENCcVV1UXktSlVjYUNhandRZUFKbHhhanIzaWowcGM0MXFTdlJVdzNFaC1EaV9fZEFKY3hKazBqV1FIWDRId2lzd1V3UEhKcFlOSWY4cW9zTHp6ZE9sQzA1N1JsWURPeTNmck9xbEZNVmdkallSMU9B?oc=5",
+    "fonte": "Agência Brasil",
+    "data": "2026-12-07T19:06:00.000Z"
+   },
+   {
+    "titulo": "Finanças descentralizadas avançam no Brasil e devem impulsionar nova fase da economia digital, avalia especialista",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQlkxVGVuLV81SnY1enBFRl9iYThtUGNpdlVKQXZ3MnB1QkRxazdjZ2o2OWN0X292dENMSlFaRkc0T2lNSndNWWFOMHNZVlAwTWVkelE5Qy1kRDFkZHJJRk1IcDMySGV2UWtkZEQ1LWpiMGJrc25sTnpreDZkYzJJakZVcFFKdXlFUFdlWjdCN3o2T0JUSzNPVVh4T0sySnY0eHNDczVpM3g1SzdrUEZvS1RXaGpSZVdjQWVqZ2xBME92QXU4N0NSSUdiSW5iYWFUVnZ4ckhOaU1jSVE?oc=5",
+    "fonte": "Confederação Nacional de Dirigentes Lojistas",
+    "data": "2026-12-07T18:52:38.000Z"
+   },
+   {
+    "titulo": "Nova Indústria Brasil será política de Estado, diz ministro",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOd0FZcnhmRlBTSEtvUWdGR2pDSlZGN1dhclh1bTNjbWFsTjd1Q0t1QXljUUZrRnhaZU51cjY2aVFEelJOcEg1amVGbEFyNWRaM2JZOTRtMXBFSnpaM0wzQW9aZzI2OFV0ejNlaFlvbl8xdjhsYUxucDUxdnJuS0lzd2FlQmhMd0ZSaHNmU1pwcnhNWWtmS29mM2Zob2hEcS1DTW1kYkVyTHVNU3h4d0h0U09Vc0xVUW8?oc=5",
+    "fonte": "Agência Brasil",
+    "data": "2026-12-07T18:31:00.000Z"
+   },
+   {
+    "titulo": "Consulado do Brasil em Portugal passa a aceitar Pix em projeto-piloto para outros países",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxObUpqdFRvMzd0OWlwRHZBYS1UOVBIUEQ1Ni1ka0xueU1EVFQ1ZG1YVk9WTlljYnp0OXhMSGJUV0hldURyTGZEYzRzT0FaNzFwYk42XzNyUXIwQ1ZrbDhiWHI2UzQtb3RHSEdFMkdUZGlnZEt2YmRDc21nemVVUGsyTjBHV2tWOTBuYldyYU95Y0lxb3F2ai1YREN0b2RueWRvOTFvWTFlMGdNRVdHbk9MRGplbUlPeE1DRWFrMFhNQk5FVTJOTVlLaEQ5aFJlUTFmNndQRjRXZzNpNVFxc1BWNNIB7wFBVV95cUxOWmVjdW44ZTRISWpNQWRiVTNRUjk3M0NxUmQ1OXlBSnZnZEtrd25vS0M5TWJYT2lMbHNwUUl5Y2Uta25ZWnBJT3pSQ21tUk5nSzA0S1JWYnNRTEJGTk8ycjVPZ29yRWhJNUc5XzBVX0ZtSEJTV1lpZGVxakJQcmNNYklmVDdnMWtzV0pHSkpTZU1YZXNfZTBfc2NsZUZtd3VVTXk1dDdWclBDOEtfZUNCRmJEQTVyUmhSRmxsaEt4SWVjdTZQSDhwMVJzWU9UcnlsTG9EX2s0NER3THA5VDhYbWJQNlZKZU5WamlIVmtMQQ?oc=5",
+    "fonte": "O GLOBO",
+    "data": "2026-12-07T17:33:47.000Z"
    }
   ],
   "politica": [
    {
-    "titulo": "Eleições no Peru: Roberto Sánchez pede recontagem completa de votos",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVWJiZFlxT1VuemNBRHA3MFRJUUxjX3ZvazZ1UXNVT2VBTVFDRnk4RGM4SnNoNnVjTmhQUEdMRkhGbDN6MEpuYXRNOGl5UEx1WFpqRnplT0RMTEJNdms4bzhZNmt6UjhILVVZOTltejVRX0dycm9sdjVVUDhlZ2h4UkFOTlg1Qlo1YmpzMHA1Q0xMdGlrbDBPOTVjdE1hdFhTdDV1T0hxblgwT0dGOWV3?oc=5",
+    "titulo": "As ruas podem ser algo mais que uma imensa onda vermelha?",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZEdwZW41OEZMcGVGcWl4WnZaMmU5TlF0ZC1NM01LNjgya2JZdmZoYmloQ1c5MUZJZ2xCYXRzd25MZUtTdDgwc0x6bmxSYk52dFFEUDZxWVR4MUhtaDJ0OG9HUzZLZlR6VmhCaXZkOWRqMUZnT0JiWWFrNkY4eXl0dXJTZktNQ3d2V3l5SFZaNFNQX3JrVmxkQnIyenBWYVRzTmFpSWUyOXFSQWFLUWJsdlBaanBQdUYzZ0p5SHlTTlVac0xF?oc=5",
+    "fonte": "Brasil de Fato",
+    "data": "2026-12-07T22:11:00.000Z"
+   },
+   {
+    "titulo": "Redução de penas por 8 de janeiro enfraquece punição histórica a golpistas, alerta cientista política",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNU5pVEtEcVMxVS1PREZ5aUNHakR1NGMxYVoyMXlEak1vbV9xMjdlZmEyNTBXWGlqTjVWMUtuWThwVHNfWHE4Q25ZbkhXS0J1MGhRd0xsdURZTU1jMjR6MXM2ZVd3eDlLdERUeXhkbXdDeXpUUnRWeXg0RmlQbFc1NjFtanA5eEtwcUxlclRZQ0VJU3JnY3FELWZ1WWRNZ0RQdV85bk9NeXRJZjJ0T3M2LUhvYWZNZms0VERLeWh4SmZUTVktcnU1R2U5SnI0cm01UkVZRTFVdkdNQkpF?oc=5",
+    "fonte": "Brasil de Fato",
+    "data": "2026-12-07T21:46:00.000Z"
+   },
+   {
+    "titulo": "Emirados Árabes transformam IA em política de Estado",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMzJQTEY1bDFkdjAwT0ZUQXdjNS1mZGRmcXY5LVBzRkprVFBNdlZoZmF3T2JfdlYxM2tiWUMxNGxWTXU0QldneXVyV3lDb21jSFlKWGgtUnhhNW1hUVQ0S3RLTEZKclF5SHFkQUpaQ3NSemluSHQteWdHcWthcnllUmFxU0RaNi1uOW90Y1hLWTVnaUZkY0xYVjRaX1NnVzd1bVkxNXMxWFZLMTBjbGlYZG9VWDF3VFJoQUtxSFZjNjlmNlgxRTFfNFU2dHdlVkVrTTRvY1JSTWVpaks3?oc=5",
     "fonte": "CNN Brasil",
-    "data": "2026-12-06T20:19:32.000Z"
+    "data": "2026-12-07T19:56:45.000Z"
    },
    {
-    "titulo": "Calendário econômico: decisões de juros no Brasil e nos EUA são destaques da semana",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeXBzZndPZWJBeWNHcWEwMzNsTEhCRjlhamRfXzdBeVRrNkhLTTFqRm1LelFnN3l4T2ZjNzVvRy0xc1pkV2dwbkhPdjRBVllmc2YwTV9kR2ZQNk9pN2RBMEExa0xtNS1ObGlSc1RQOXNtMUZYU2hsY3dfYW55QXo0RUhsVmVuSGI4TFAwQmtBU2tVSm52TWIyYzZxdkFNZjV2eEhQM3JyT0ZxM3BjUnZjN1YwWG9XZGtw0gG-AUFVX3lxTE9kZGdCNmJCeTU4cWsydFRxbXFuOUc4U1BoUjI4eWJVNkxyUEZzYTZWTWdLMGh5czR5S0lqZzNTR3JZOU1OdEhPSGtUUVVUZGd6ZFRaYzdNN082allEamhPYWZ1bTVaRmpSdTVnMWZnOHh3S2xkaEV5M3dnLVFuUzBzT1JNVXh2S0I5RElDTkJ6SHdfcVpGTVhZZTBfbUdQTkE0ZFVZaHUwUVA5Z3NveXhhNlFhZWZPclY1UkM4bnc?oc=5",
-    "fonte": "InfoMoney",
-    "data": "2026-12-06T20:00:00.000Z"
+    "titulo": "Governo anuncia novo pacote fiscal de R$ 100 bilhões; entenda o que está em jogo para juros, dólar e bolsa",
+    "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQaWtLaldxeWt2TExCdHpsVlB5MEhBMjVoS1BXem5fTnJNbnFIQUZlOHZtT3JkQ0dFa2ZHeGg4TXc2TUx6SUxqWWpmcXpBTmxMYkdFczB5TFJ5STVvMnc3RkRlWTN0Q18tN1hTWkdWSkF0TDhkVDJRN0E2SldFanZ2cUFVZGRnLUpjZjhkVTBxYXh1dFlsd2ZNWkVaWGxka2l5QTMtMXloQUlwR3lFci1VcExTX21PbTdfTHBXUzhDZlZFWFI1dGpsTldXbVliX2FnOV8yLURlQWhqRUljUUlQMlhZcFFtOXgta1h0a0wxZ0c3Mi1VSHlDNkQ4cWxHYjI2VnFYM3Q3a3JWbFllQjNFXzd2VVjSAaMCQVVfeXFMTTJZTlc2VTVQUm5GbWNfdkY4ZE1tVnFJV3Y0YWJoa1kzZ3VNWDB6NUFoeXJ1ZGlSVVE2QmlhMnZSLUNua3ZxVm9RMGsyQ1hDaVlvTTNaVlRZZmV2YjExNEhCVEgwQjNHY01aMi12ZnhELTdMbElacmlhLVVsY3lBSzdVanBrSVNGdWplMUlfWDByVXpPNnhURVhpTkFLb2c1WkE0MHU4b3pfbG1PT0p6aGJlend1emRTYTZOR2ZYdnBHLUliZzJsd0lJU1VKWC1aUmQtTThVd0wyRlBOWG5UdS1wZHFBTUFZeEhjY0hQbTRIZUVYNHh0ZXJZUnFCZjhGTEk5MmVFZUlHeF80TExTenZsN0p0TURmQW1yaS0wQmVaYUhF?oc=5",
+    "fonte": "Valor Investe",
+    "data": "2026-12-07T19:50:24.000Z"
    },
    {
-    "titulo": "Vitória de PP e Vox na Espanha: o que pode mudar para imigrantes",
-    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9GRXRQMkthaXUwdzVJOGV1S2g0TWp2Z25scm5OUUZxQ2VKc2wtTUFPcmtXbmdTVFM1VzY3bk44MzNyZ1hYTWF1UW5qa1RLbExVNWNST3hlT0FhY3hNVlUzLVR1WdIBaEFVX3lxTE9ITkttSUFWRmVXNVhJT29Zd1FqQlpRT2pTRFlMZU01SVNFaWY2bXRiMXhpRV9NdzVhMV8zQkd2Q3dmNHlJZHJTOW5jOWJHTUlNODdOVXdaWTEySG81bmJWd2VwQk1hRXBv?oc=5",
-    "fonte": "BBC",
-    "data": "2026-12-06T19:51:51.000Z"
+    "titulo": "Nova Indústria Brasil deve se tornar estratégia permanente, diz ministro do Desenvolvimento",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY2ZVM2tIT1d1N1A4ZTVEOGhVNzd6RnZUYnVKODE4MkRqZG05MENSVHBkc2ZrSWxIQkZTSkYtaG1CdkRSc043M2FiZnRLMEFJTl9melNkRzJGN3pkbWIwbHYxN3FNbXdZc2gyLW53cDNud0FlSHdHX3Y5N0JvdmZJWERFZ3A1Vm53NXBrYllDYUVIYlBnWmJnR0Q5b0FjOWltV2pHOURST0JrYl9lOU82Wg?oc=5",
+    "fonte": "A Crítica de Campo Grande",
+    "data": "2026-12-07T19:40:00.000Z"
    },
    {
-    "titulo": "Lula promete divulgar novos ministros nessa semana e critica Mercosul",
-    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTTR3aUlLTFpERFRELTk3SDc5UDVmLS0xcEZWMjcxNEdJTXo3Qmx2QjZlQkRoWWxDazdYSEk2c2h6cXQ1OWpad3V5TUlzSlJhT2RETnlxM0pnWEFOcXU5MXJMY09FQXNDbGNYVHgtbVA3WWhaWThQVzJXbHlJSXNpNjBwZ1NPMlY3amR6YnIzY21GMU10RHV1c2w3ekNHNk1wXzFtOWVYdG9TbVpXNF9ra09NNGJIUkxPQTRVNVdWejZ3S29WWEZEbEhZS2VjWW5peEpKVVlMNkh1RmpYOEM4eA?oc=5",
-    "fonte": "Agência Brasil",
-    "data": "2026-12-06T19:27:00.000Z"
+    "titulo": "Governo defende Nova Indústria Brasil como política permanente de desenvolvimento",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRUtVTTlDcFVJd2o4enNFNHo2cmlNSlR4UzB1dno3OUdLN3JaaWNmUmVEaU90QURhNUhHY2JzdjdIaUFVR0J3NkEtN3JDMkNTM0ttMUxPN2o4Mm9SMi1FLTB1aU83SlJEd24xbVRUdkQ1TXZiSVNCQmRHdWxCbzBQWHpYcThPZWx0STNFdmdWZ0I4cDdXQmxJTzZTeWdIbEVNeFVfZzF5UXd5a0VQMzZmQk9yS2V5RVE?oc=5",
+    "fonte": "O Estado CE",
+    "data": "2026-12-07T19:36:55.000Z"
    },
    {
-    "titulo": "Milei volta a criticar Lula e diz que política do Brasil é protecionista e prejudica Mercosul",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcTVuQWZuTWtFT0syXzRnMFVTN09UVldjVmhaM0tFN1V5WTJ4N0xORWlMZ3oza1ZKWll0d0pNaDVPS2Zla0NhbHg1WThyYUpqc0NOZ1hNVnBZaW05U0hoOGdmY285X0QwaHFIYXZuTXJYMHA2a3prTTlfNFJVNVBrS2dhMEJlYTZUNWU3SlFGcHRGYlh4ZjFia3d6VHA0NWl3SEhZVzJvUU43TUJJcGU2S1NGQzNYdkZkSlE?oc=5",
-    "fonte": "Exame",
-    "data": "2026-12-06T18:32:22.000Z"
-   },
-   {
-    "titulo": "Lula diz que Brasil trabalha para zerar apostas on-line",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObG8zeHNScjFiLUVRWE9XcVFnTFRDVFYwenh4M0JLa0djX0ZoNV95ZkFsdTZaZ3FVT2JRYVltME83dHQ5eEllY3g1ZkZLdHdxZ0FELTJlUjdEaUJRRTNjRWNFajJHazBQTnhtVDhQNGZPaU41ZnE0ZFFobTgxWEdQeXlnQjE0SlhUcFVyYkJSQmJ1TVZKQ1psSWxQcVpMZ1h1YWlBR1ljREpGcHRmOWdj?oc=5",
-    "fonte": "Agência Brasil",
-    "data": "2026-12-06T16:51:00.000Z"
-   },
-   {
-    "titulo": "Bolsonaro pode ir para semiaberto em 2027 após Dosimetria, diz professor",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdGpvYTdEUklRWldwZ3RqTXNEZ0F5VnlUb1VUUEhXVjUtOEZhSGpVTlI5QkY2bkFoT3lSaHgwZjcwZl91X0xnRDlqMEotWWp4bFRIcFhOYklzYWdqemRTa09yeEFrRmtCX0pQWWJ6VXVqVFdsSWFPMWRRRGdoaGVuSU9uc2xVc0dRcXhVcW82STZNS3hVY1dGOHNZUkREOG5kZEZTQ1dZYUlDbGo1RGJZ?oc=5",
+    "titulo": "Alcolumbre pauta PL que pune discriminação de bancos contra políticos",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQemxLQk1jczBmd2ZVSzlMOWRITTJrRkl1ckhfRDJSYUFYRDdaYTB1NTZmZ1otVE8xajNBU0tRWnMyZ25nX21nZERnZl9qbW9HdHB4VkN6M2RKdzdTV0QxRXUyNVBFVVlHdmoyVm1mcmtydnBMNHpZNm55U1lvTWxlRDFycFducWhVNHA3NWVJY3lGSHpRVWhFTlBlRXRoZXFLQURLWkhCeFM3aXAx?oc=5",
     "fonte": "CNN Brasil",
-    "data": "2026-12-06T16:37:13.000Z"
+    "data": "2026-12-07T19:30:41.000Z"
    },
    {
-    "titulo": "Lula defende que Brasil ‘fale grosso’ diante de grandes potências",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdHVhLW9BY1d4blpQQnd5WTFDUWNwZ0RzdF92bGpNdS1faVBQajRyWk1BbEFxVjFmcGFreERNcEJNYjhUaGRHbHZfNklVYjAyTlFtMmliRURVclpFdTloUU1VUXBKaXFkcG96elBPYUVneHZoem5vSzlMNkQzSGVLYThFZ0txZnpKNGwyNXZfTjVlVXhqNUM0OUNRWHg?oc=5",
-    "fonte": "Band",
-    "data": "2026-12-06T16:27:41.000Z"
+    "titulo": "Tarcísio cobra liderança política para ajuste fiscal no Brasil",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObGlHYmJMNFlwazlnak9XVWh3MWNSQy11V3J6TnF5bVNnandkYmtlWnl6WUQ1Vml3T2xMZE8zSE12ZHJ2a3g1MFB6YXhqM25RaXFzcFBtMnZzdGk1Mkh3NjFiN245X3ZEX0E3ODRXUHl3c2hBZkU2Tkhtd1JILWJCVXYtUmhlb3VCTmdCeTMwbjhrS1VESnM2dm94QmppaEphODlPeFdZcw?oc=5",
+    "fonte": "Poder360",
+    "data": "2026-12-07T18:51:24.000Z"
    },
    {
-    "titulo": "Lula diz que Trabuco já era rico e que poderia dedicar 4 anos ao Brasil",
-    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdXJURkhpc1oya3lNdV9nRlFCcFNiRk1OYUF2eUVRQ0pRTmplVWMyaDZkTzJ4VENmNk5qem9yRERHZHNDclhhWG5SdEg5cDd4MjZfdDkyQk5EbkhMQ19qNGpxclN2TG9GMHpGYVRuRk44S3pXTXJVNGtJTFViS0lHbC1pUkctbkJxdDBVQk5YZll5d3B4WmUwWnlYVWVYR3hlYm9Na2xhUFRnemxXSVJ6MU0tQnlWUVRjNEQ2NWUzdmkyeGsyNjdqMlNTZXBBdUNlT2JzSlVjaw?oc=5",
-    "fonte": "UOL Notícias",
-    "data": "2026-12-06T15:32:15.000Z"
-   },
-   {
-    "titulo": "Sete municípios têm eleições suplementares neste domingo",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORG5DSUtOWmpRcUJjOXNRRDVaUmRNSkdVMFJYOW1TWWp6S1JUTDNoU0l6aDV4YVhFdnJFUVFCbVdMVFMxelNVM0VWYmx1SS1OSnFMYUFpUmp6VXAzWTRiaEFHdnh5WXJOMTJvSVZPcXVtb0o4X0ZtdU93UF8tVF9ZdlJ2RW9yWFZ0NzBnZkRKdG9nZmFsRkdTa01jZUdjUzhLQmQweExPWE5kRWhzeWgwaFNqbWU?oc=5",
-    "fonte": "Agência Brasil",
-    "data": "2026-12-06T15:11:00.000Z"
-   },
-   {
-    "titulo": "Em live, Lula critica \"lambe-botas\" do Mercosul aos EUA",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQ1ozbE5qSXNLQllEenlvXzR0SHBCbXQ4UGl1NzVrU2lBSkl2UUNjeHVpWEYyeE9xUDZNS1Jtc1lWal8zSEh6S1hmTGlIdmp2OWg0QnhxZVdTY29hVHRpX0Jfc0RjYkhhRXlDbElBYVFIb3pRcS1GNlZsVjZOeEEwOVFPMjVxT2lnZmRxRVRwUUowVmo1RUE?oc=5",
+    "titulo": "PT resiste a entregar articulação ao Centrão",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNelhNTlVHQXloWVNHWkdFLXpFYTZqQUNHeGxaRUQzWndFNFI0SHdpd3FXY3hmU0E4LUhKYjUwZ2NEMWcyNHlaU0U1YWU4eFQyamJYNnA3NjhHLTUtTkJMRk94cVVBc3Q1d3EzajZBMmlHcjNYWHk5UklMOWpHWjNUQVcxYU00UVZIOUZvYVpOTjQwQUcwNDBxVjR6dW45RHhybjlVSA?oc=5",
     "fonte": "CNN Brasil",
-    "data": "2026-12-06T13:35:41.000Z"
+    "data": "2026-12-07T18:48:57.000Z"
    },
    {
-    "titulo": "Pesquisadores propõem instituto de pesquisa sobre a população negra",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMG9EQUUycTdkYVl4YmdDTXp2ZzZaV0VSSUJRRHkzN1lwaUlxenUzRXY0QW5ody0xTEF5X09oVzdiZzdsV1JibW1pRmhTMEFsNmNoNUFvbENOazl0cndGY2hqejR3STBia2JMMjJFX21Yclo5X0ViQi13ZC1Yelo4MVk3VktYUnRDS1FKWlp2d3F2d3hQUEUwUlBmWnRZMWZpdGxteEVHd0Y0SkIxSWRPQzV6UjBuVFpnck4xemlFZEFvNjlJa2h2b2xQVQ?oc=5",
+    "titulo": "Nova Indústria Brasil será política de Estado, diz ministro",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOd0FZcnhmRlBTSEtvUWdGR2pDSlZGN1dhclh1bTNjbWFsTjd1Q0t1QXljUUZrRnhaZU51cjY2aVFEelJOcEg1amVGbEFyNWRaM2JZOTRtMXBFSnpaM0wzQW9aZzI2OFV0ejNlaFlvbl8xdjhsYUxucDUxdnJuS0lzd2FlQmhMd0ZSaHNmU1pwcnhNWWtmS29mM2Zob2hEcS1DTW1kYkVyTHVNU3h4d0h0U09Vc0xVUW8?oc=5",
     "fonte": "Agência Brasil",
-    "data": "2026-12-06T13:24:00.000Z"
+    "data": "2026-12-07T18:31:00.000Z"
    },
    {
-    "titulo": "Jango foi envenenado? Filho defende tese 50 anos após a morte",
-    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1rU3ZUTGRmbkhEQldTSXpjc19xWlQ1SXYwNFF2THJ5ZFlJM2EtN1kxVmZPTkhaRUpyNkxoSFBNRXpPeUwzNjY5WGoydEwzaDdGY19oOWZwQXZtbEZFYmVuWm52VdIBaEFVX3lxTE5CSjFFS1pxbDd0N1Nta1RQUUViWXIxX1lvdW1RX3dhZkpDaUh1TDlRWGlyZ2g3emxKT2liM3FMRVVyZkRCS0V6Vkx2RUFxMEVwQUQwSl9majFqNEJfNUlmamZOWjV0eDBV?oc=5",
-    "fonte": "BBC",
-    "data": "2026-12-06T12:14:21.000Z"
+    "titulo": "Tarcísio defende acordo entre direita e esquerda para aprovar reformas no Brasil",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNekpvS2VBOTdlNVQ3bXJrSVkzeHA5bDFiTmEzcXVFMGdpeVVSOTJCQjVyUzdtdDk2dEpfM2NqLWw0Tm1uUFdzZ2xNUkh1emJ0MWpDaGxCdWFXMHZqRUd3bnNfV29KYXFaT1J3NVl3bmRnc2R3LUh1MERiTWlxMGZMY01aNktHQXdQX2Y0TDJOUDU0RGstVV9WQWp4Nmd5cndHZDNRZVVScEFGeEE?oc=5",
+    "fonte": "Gazeta do Povo",
+    "data": "2026-12-07T17:58:00.000Z"
    },
    {
-    "titulo": "Conheça os caminhos para a política climática, depois da COP31",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRjdnVmE2bHcxUi1sVmpHeTRGUjBGNGR2eXpNMlFjU3BmdmlYdm1YSTgwVk12Z2g1UHBkZTBBeFhDcGVUTElBY2VnSlpuQ2V2SkJRay1RT3owX2d5WS1IZGZwS0s1Wnl4NWRzQTd2SUp5am03bFc1MlhJQzF3WFV5dWhSbTVJckU0U3EyN2J5N2MtWmVybVJhZ0Jkb0dibElhWEUzaUxpYWV2dmpFRVNkYk9KbHhGWS1CU2pEajVyTQ?oc=5",
-    "fonte": "Agência Brasil",
-    "data": "2026-12-06T11:56:00.000Z"
+    "titulo": "Movimento neofascista italiano chega ao Brasil e mobiliza descendentes",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ2hCX1lyMlRRNGFnSWZpMU5aQk1zMi1UWVhSM2NZQ1djeGNVUWNZU1RNSUxIak84T05zeWRFUlExT2VUR185NGMxUkt2dVphUGVaaUVvN1pLdkxXZllpR1VYTUtFR1pvN1JlWTRnRkREYUtJaUZjc1czeUdIeDh6dXByVEM5U3dOV0dHQzM4dWk5bjl0OWw2blFoOU9pYVBQcjIyRlplMEl2WVd4dng3bU5TV3NaTV9JYi1UNg?oc=5",
+    "fonte": "Folha de S.Paulo",
+    "data": "2026-12-07T15:30:00.000Z"
    },
    {
-    "titulo": "Reformas de base propostas por Jango ainda ecoam 50 anos após sua morte",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQWV2dll2Rmh4RUVSZWtiWDA4SFRDQTdubHJIbkY5N2dRdno4N3VQdE0tNFpwb0tnOXp3eEVGb2U2cGZsdFh3Q1VqWkxmcVhSWmxUT1NpOFZDRGxjZ2NleWp3SFJIRG85TEtCdTdONDQ0Wnh6ZXRhNGhRaDltRkJqeFd6cDB1a2Z5b3QzMEM3SHYwR1ppZzNibVRoY3BnUzY1SDY4Nl9aUkxISGM3czNr?oc=5",
+    "titulo": "Alckmin e o desafio de uma nova segurança pública no Brasil",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS0tLQV91aTF6cTR2VHkyMnNvU1RIbkxuQUNlLWlRZGVzUUJ3dm1zM3Z3WHBva1hhd0RfMHB4dVlmRUF3cUhGamJTQkZfU0kxc1pxQk54eDhLb2g1b1hlaVdmT0thNWYyX0ZNS05YUjBibk9WSm80bDBNMHk4bW5KT2JWVGdGdUdEckF4ZmtnSjhsaWhMcjcyZTBmbEdwRVhrWmFXMEpfWnQ1Wjg?oc=5",
+    "fonte": "JOTA Info",
+    "data": "2026-12-07T15:00:34.000Z"
+   },
+   {
+    "titulo": "Irã pede que Trump tenha \"coragem política\" para parar a guerra",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdU8tMGZGR0h5MnpFVGhrUHNoMkFXbEw1RHNLWmQySUIyWHYzZkpZc3J0OGIxdjhQVzJEVUVzTzA3OVJ4MElZQ0syTUpxdkVENXJnaERJLTN4LUR5SE1DZDlqaTVvMkhWTldHQXZuY0ZzVHk5XzJCYW1ZRFhJTFRrQnM5LXp0RWJtdGZ3M1owMHhDTHdKSnNDVWlGVkxEMmRLdnZTMmQ5aE9oVGNDOWJHYjVB?oc=5",
     "fonte": "CNN Brasil",
-    "data": "2026-12-06T07:05:33.000Z"
+    "data": "2026-12-07T11:51:54.000Z"
+   },
+   {
+    "titulo": "Divisão política entre Brasil e Argentina eleva tensão no Mercosul",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRHNUYk1YckNhUXVLZlNYWHktd0JmUUVUNDNnYmZDWW5vLUFzOURQaUJydndYOThwWXRlWXR6d3FReDlPWU54TVZ4ajhYbjdIUWk4UXkzTGUzY0J1R0NaVEtFZzFnbC1JR21BOGF5SXB4djhoOU91bDJrOHlfYkVTcEpJcVNYVDNmU2pIdGpoNjl2WEpmam9BNUlaWXZ3YUl1U1A2SWFlWQ?oc=5",
+    "fonte": "BNamericas",
+    "data": "2026-12-07T11:25:13.000Z"
    }
   ],
   "alesp": [
    {
-    "titulo": "Projeto de hospital estadual em Mauá avança na Alesp e pode ir a plenário",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQR0FGTVVyNzNUUk9sSXVrdmJTWnVxTlNhV0xoZGNPZ0dWVjlmclFJS3ZBTnE0X1E1dTZlaFdaS1doOUlPNHAwd3dDdkhOSGM4MVdCZUdqWk9LTUxERzBmWmtRcnJzN0RvTE0xTUx6U3ozVGpRZ3luRHpRRFFadV92OEhTS0VuaHlmdTQzazBGN0lVTy1KWnlDTHdiZWF2TFJwMnN2S0tDMzNEb0tha2c?oc=5",
-    "fonte": "ABCD NEWS",
-    "data": "2026-12-05T19:54:00.000Z"
+    "titulo": "Alesp propõe congelar salário de Tarcísio e de deputados em 2027",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1iNkhtMmhuNlNGaDV2MkRKNC1yTkRxazRnN19SRFhfNDQzWlY4MkpEbWtyRUFmZS1jTER2cXJUTVNtdVBPdnRWWUxGazlXdzdHNDFRYnBId2NIdlEtbklGSWFHTFdqVW1WR1g0UmZCMlBCZEhq0gF6QVVfeXFMT2RvLWl4ZzNocjNBVHEtaFh5ZWxHT1lTUmx3T1poTjFRQUJWVTZnLW83S3lUUWVNcDFzem1HbmlQMVpZa2ZnMHh4cFVYcExxNlo3MWN0bmFyLUQ3R0w5QjRkYndua1l3dXN2d0NpQ1RLeTJKZ1dRd2o2bGc?oc=5",
+    "fonte": "Diário de São Paulo",
+    "data": "2026-12-08T00:09:37.000Z"
    },
    {
-    "titulo": "Alesp: Eduardo Bolsonaro e a disputa pela presidência",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUkVKcVA5R3lmeXFDVmNoYms5SEhSTnl0Qkc2SXlNU3RnOTlWYTFVaEQ2N0ZrWWhrWVBLWTY1Vl85ajdYc3ZQX2R3TkZHWXJhNnJvNlpuRHFxSERpNFo3akcxRWp1V0R2QVNGVGoxR1JPbnkzek95a2pmSms4VHRsWWJ4YTdDaTY3dmZJQzhIUlQtakxjcDBCR2Jid0JnWWR4aGNXSDZ3a2pGNU5wUmdVXw?oc=5",
-    "fonte": "Metrovale Notícias",
-    "data": "2026-12-05T16:49:33.000Z"
+    "titulo": "Falhas em trens da Trivia e da ViaMobilidade chegam à Alesp com pedido de CPI",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1hNnJaeVZUNzJXTDBXZEV4UVhqTWFJbk9HYWN2WWI4VC1fa3BMVExPejUxQWR4RHo0bTZlbmdoNHMwT0Eyb3ZFNGozbFpSQnpOMTVLcUtEaFpDRnNWZERoUjRXaHd4QVpJUGFXbHBBQXBtdHZOcE9j0gF8QVVfeXFMT2NZSmlGU0FtM2RJVlFrdFdLemJHQzRXX0dfQTgwYS1mV1MyUVplRVZZcXFFTXBiYkFMaTlEaXVmSHlrNVdMT3l0bzZ0d2t2VEg3ck40WXFIN3ozeHJveDlGZ2lEX3FHSDJSdlRHQmVMVEh3bXlkR2ZORm1WeA?oc=5",
+    "fonte": "Diário de São Paulo",
+    "data": "2026-12-08T00:06:40.000Z"
    },
    {
-    "titulo": "Prefeitura de Suzano recebe veículo do Governo de São Paulo para transporte de doações do Fundo Social",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQ3FvWjVDUTRaeDA1bE5xa0ktMG4tUEdJQi1TMmo0TFdIdGVSQmNHTlRYOG9tYXl6UmIzTjhLZ1ZTOEJOSXcyd0E4akN6SkFkeEI4RlI2bUV4VVRkSjFmaklkY1A1ZUZocWVHQlRmN1ZmOTAyWU9rYU5BRklxWkk2MUpycXV6QmNYc0hxZTFVTndtUkFHRVFWbnlFQ3NBV2hEZV9UcHZYYnJ3TEZhRTZfR1NOejJVdHF2aDJIVlhHNE5XMXZpNlBLREJxWU1xVDgwWk9J?oc=5",
-    "fonte": "Hoje Diário",
-    "data": "2026-12-05T15:14:44.000Z"
-   },
-   {
-    "titulo": "Marina Silva detona Tarcísio por cortes na pesquisa: “Ameaça projetos que salvam vidas”",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObU5IbVZ6dFFCaEtBSXcxUGdqVU1KaHI2elRQek82Qk9jbnFvaHR2d3FTYjVFN0JkVGYyc3A5WFRhWHp0cDFsdUFpNUI2UXl6d3NtSnR5MTYtZ2FkSlhlSnNQWTNSc0c4azM1VEtHalpCVFFYa25jQmQyNm1vcGF1NTdBbTY4OXViRmpVWmt4NzNEaExoalFxa2RxN0phaTdibUNYZC1tSTVaNlYxTHF0NndiNWdTYnRfT0JCdXJicmxJSWwzT3hVdXIzWlM?oc=5",
-    "fonte": "Expresso222",
-    "data": "2026-12-05T14:40:43.000Z"
-   },
-   {
-    "titulo": "Marina Silva denuncia ataque de Tarcísio à ciência paulista e alerta para risco de desmonte",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTGROQW5yRzFiZkFNemNBUGc3djZsMmQzWmRrR21KMXpUQmk5Z2dxeEFnZnNEWUJRd2pfVDhEay10MFVpNlNhQ1Q3YnJyS1hjd2xWNE9DOV94eGp2Z1pmYkg1RkE2Y2xuaDdiUlBpV0poZ1l2aERrbl9nMi1WUjNZYXRWQjlQX3R5LUxKYmFwdXBBSmd4R0QxQkdTcVBTMGhURmhJQUhIY01BM2pVNXk1ZkREb1F0T3pTUGJyem5kNklaUDN0RXNVUEVjaFBqZElaOVFz?oc=5",
-    "fonte": "Plantão Brasil",
-    "data": "2026-12-05T14:34:17.000Z"
-   },
-   {
-    "titulo": "ABC e SBPC repudiam PL que extingue fundos de institutos de pesquisa",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMV9yemp4X2lRajVDUUlPS296bDZrOEp3M24xMWZOc0dJSkUxU0FNeWxHajNNSWNkRHQ3blUwUklNc2E4WmJ1ZXltMVFGaEc3aFJCaEJHSDlVSzlMYVNrYlRubUJ3V1NfbzIzeFJRa2huNVhzRmotMm53SkNrMmZIU1l6emZjdTFaY2pOSDVuRVJkamo3dzhsR1Q4VllITlpwWS10d2xQc0txRUnSAbABQVVfeXFMTXpkZVpQX2FkNFMxbzh1OURFVmRONlhxM3oxMWNCUlVId1pqTThDeFdnVElJdUxyaHM1TFpfcnlxazg0el9fTkRCaENNaDRpa3djZ3VaY2hkcHE3Z2tDZDV0UkhSd0EzMUZZNnlsUkdPX2Y4bmpLcFRUWXF0cmUzR2JlREI5YlNoOUV1dXBLd3R2SldFeTlPU01vM0p4XzB6aFdBZEhlZHZYcks1WHR2UHU?oc=5",
-    "fonte": "O Cafezinho",
-    "data": "2026-12-05T14:05:00.000Z"
-   },
-   {
-    "titulo": "Tarcísio recua e desiste de vender 13 fazendas de pesquisa avaliadas em até R$ 408 milhões em SP",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdWVDX2o5S0VHblVjNFRKSDFJeUlVbElpUFhXZXgzc0ZyMkpQOEdyVFpEcUtUeEx4RnlpcGlyMWh4b1ZuRFdYdUdJTnNuUlVZUHpMaTN3LUdUbVgyaTNrN29yb3djbXdDMDA3OURxSFF0RnYxeWhSSzNkd0FZZWFrdFNiNEdEbUpJWnc?oc=5",
-    "fonte": "ncnews.com.br",
-    "data": "2026-12-05T00:00:24.000Z"
-   },
-   {
-    "titulo": "Zanin vota para derrubar escolas cívico-militares de SP",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZU90cmRxbmJSYXFlaVNhcVI5bjFmT2UtU0lXOFVXRTk3Z3I1LTkyVXIyVHFxeURyR1M2SGhUT25HandEd2RmZUFfRmVYYThqMEJMcXkxUkMwM0FUY3VBNENQSC1zUDRzSkNEUXRsRnNHdEZaYTYzaTFXVTdJZnBGeVNudl9iZDB3OWNJWjdB?oc=5",
-    "fonte": "Claudio Dantas",
-    "data": "2026-12-04T20:00:10.000Z"
-   },
-   {
-    "titulo": "Deputado Gil Diniz destina R$ 500 mil para modernizar a Santa Casa de Riolândia",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWWJiaENUVUlPOVg1dERtdEhPSmI5WlpjTUlydU8zcXB0RklLanpNQWdYNlBEa1FPRnZ4V3lkT1JVM2tiQnF5ZXVCalVESG1qZFhXZHZTbE9iYjE0ZjdjcWo5cXNXQXo2RFBYUThrTHlQVXhUM29RcUZtc3QxWmo4aHFTbjJEOF9fQmR1Tks3RWxNTmlCX29Yc2otU2R1MGh4bWE1R1dIak53Zw?oc=5",
-    "fonte": "Região Noroeste",
-    "data": "2026-12-04T10:36:00.000Z"
-   },
-   {
-    "titulo": "Articulação de Eduardo Bolsonaro nos EUA agita sucessão na Alesp",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNLV9TWnNmTTNwaFBIUEM5WlowVUJkRlg5dmI4cWVqZ2VFeHFGY2VlVWx6UDdsVnRmSUlhelN5WFBKODFCdHFXWC1JOWNqa1RpSlk0bUc1NVd6R0YwTWlMQmN6VEVZZmEwMW5reHFsb0laOXFoaEE0R0h2bkRPRlNRUE1EdG9jVlBZWVU3eDYxUDZXSVN0ZzhYZEZIMTlzSU5ZS1JuYk9FN2ZqY0RlVXRZ?oc=5",
-    "fonte": "Plantão Brasil",
-    "data": "2026-12-04T10:09:17.000Z"
-   },
-   {
-    "titulo": "Frente da cannabis medicinal na Alesp encerra ciclo com balanço de ações",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdDFWWEo4ak1xRGhOakVjZ1BzUGwzb1gwMlhfSkxGdWhQODZHU0I2dDNXajdlMFoxZl9wTEtaay1XaGwtQlJFS2xUUHltUTFLSEpBWHlZYVptRUtCa2lWVWlqU2hzN25zMHRObWtwWm9pbXhQZ0FVQ2FIU29SNS1FMl9DX19RaTlFN1BiTzBscTF6NWdkc3NuWHowQQ?oc=5",
+    "titulo": "Bruna Furlan é homenageada em evento Mulheres em Destaque na Alesp",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbzRXRUlqNGs0c0poVENuelhNVzZlV25KWXVZNzYwNHRwMjNXUEloVXptalkwRXRtZExRNWxlQmhMempia1JyQTlXek1sMloycFAzczJBZS04NFBIQ09pR3k4OGZ0N2MtazdTV2FJdTN5YXdjNG1USWtiNVBQS01YcXhzbXlJTldIN2oyX1lsMnREMms?oc=5",
     "fonte": "Zero Hora Digital",
-    "data": "2026-12-04T09:48:22.000Z"
+    "data": "2026-12-07T22:42:46.000Z"
    },
    {
-    "titulo": "Assembleia Legislativa de São Paulo homenageia representante da comunidade portuguesa no Brasil",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQd2dHbVFZYXVEZmk5QWgzQWY3Z3hwWURSazdBbC05U3ljVndqLTBvNUIxOUg5cXBuQVg0Q242WDFmSUxnOGh3bE4waUFiMEl5VkJLeUMxZ2lYZXluYmFpeWV0RjJnSVJHOVdmWm8zaTJUNTVhZ0pHbFk4ZVhZekd2dktWYk8tUlMwa2hmTC1lanRfb2VBQ2YtUlBpVDRIb3BWS0RTUHBWeTU0eEZXS1dDNnN5YlpNcXlELUVmVnNRZnFRcFo0M2MzU0RnS1REd3Y2NUJj?oc=5",
-    "fonte": "Correio Da Venezuela",
-    "data": "2026-12-04T04:30:07.000Z"
+    "titulo": "Valdemar viajará aos EUA com dois aliados para encontro com Eduardo Bolsonaro em meio à crise no PL",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNb0ZQTEg4VC1HTlU0ZXBKUjBLaHdjX3ljaWdrbDQtT3FfOHVfUW9wLVh3UTZDeHJPeGdTQkpVRTN4VFhoXzVTTFJkM3RqbEJZODVRRVU5RzRScmRnRG1BZWlhQW9KOXRQd2dDM3Nzby1OUlZDOHVINXgzZ1p6OWYyZ1hjWGpkN1ByTENCYlROWnQ0Nm4xM0ROR3ZVTGRDWngyZWx6Y2dHQUdpOWNmNUxDZ3hwSUpmblNRSFhLS19Gdzd0Q2dXN0cw?oc=5",
+    "fonte": "Plox",
+    "data": "2026-12-07T22:10:00.000Z"
    },
    {
-    "titulo": "Governador,deputados e secretários não terão aumento salarial em 2027",
-    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQVUhsVG9RNlJWWkx0WXFNeWFSQ3B2eEFkc08tY1NKenhoYm5fYXFtaWV4Vk1MVlBYWWcxSmI1UHpFZHRZSzlYdkt6aFI1aFZsSEhGRG9zVElBbUNPSmFnMjJPT1VXSTNTcm9UNUlvNmhESUlyQS1jMHNDaFNtOFNLbGMyMktjWkdscXdDUHhZSWQ4b2RkcG81TTZTYkg5RmhHTEFtaWdnYzZxc2hFWEFpdXlGcUlaeS1QOHVKRGo5YlpMYjJ4VzJwVmRvZWlGNGJ3M2J2VHVaOVVYSFhmTFI0bDdza1dNZWE5bjZycXdsa2dibzA?oc=5",
-    "fonte": "www.correiodamanha.com.br",
-    "data": "2026-12-04T03:03:00.000Z"
+    "titulo": "Falhas nos trens da Trivia e da ViaMobilidade chegam à Assembleia Legislativa de São Paulo com pedidos de CPI, fiscalização surpresa e aplicação de penalidades",
+    "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPbkhYU0gxVUNMVHZNTUd3QUp4VlhCSWxXMkZoM1V0UW1ad2NUckFhSjY1SVVqSW5YNV9CVEoyNm9ZQnBXOGxOQU14X0dGa1o0a3pNcXJsdzFraFNkUXNacHYySVJXOW5fbTQwZTduTUZqYkNkY2R5LVlCQnphS055cEkxRDRyRUlydXlNa0ZkbFVaeldEdFROWHBuNFlUaC1EQ2loTzFBclRJVU1nUHdqQTBRcXFKVzQ2SmNfcWZ2ZUNyaWtIa1JtUkRCZUFqSHN5bzJhQXlORndQSk5lNThNVDJ1Y1ZtM0gzYXQ5UFVrMWtFWEhUc2ZaNWU1eVJHb3dtZHRIcmFsMjdGSlRvODJjRjI0em81T0p3b3dWc0xSZEtacW4wOFJmaWEwUGrSAbICQVVfeXFMUExEVFBrRW1rak9VUVVNenYyMVlLdU9EUi1jZDVFckRTX1FXbWRxWm5IVDFuTlFXTG1IeUVKWUpKMFRQVUdIZXpLMGhNR05SdnoyRlRDQXdEaWdmTjFEYjFrYmtXUFEtS3dFOENOc2cycmJZZU5CLU1oMUFPVVI0NFdfaEhzVExUSlZOUnlzbldiOHlnX3ZOeE5zMVFGLXh3b280aWdJQWhQYmxDbmV3dkpJQ3pjQUxsWTdoX1pJWHAzcGhreUNYWmlmQXdVd3NNaEtpQllyeVIxaldvZGxpNVo1RktyU21SeUdLbVlvbTFDb19POE1Fd0ZVZFdzWlFFWXRCN29WcHo0SFZKckNaUEZVY3hoWW1LeVBhbVotTzFycnZMMGVCNDYxajN6LV9FVXhB?oc=5",
+    "fonte": "Diário do Transporte",
+    "data": "2026-12-07T22:09:32.000Z"
    },
    {
-    "titulo": "Eduardo Bolsonaro intercede dos EUA por candidato à presidência da Assembleia de SP, dizem deputados",
-    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWW1JS0oxWTJQOXBtSUswVDFETkVJUGN6Y3ZmUmhod0Q0bnNzdjdUUWhBbE43NGprRG5TSnVLaURaZ1RfekkzeUcyUzNfWGJwMjRTWmQ1UXdNS1hnM00tWjlEeklfUkNlcXBDWWE1UEpCRDZqTEpiYU9mbmttTTNKS2EtdmhMdjhZMUFQdFNSa1Q4bUduRzd6OWQ1S0hHcF8taWRjTjJKNUlGbG9tWkdINU5YWmlsM1c2cWVnYk9FcUk2aDdiY2t0ZzNsdzdVaDVUSDc4MVl2cUs0ZWI2SmhxemlFbw?oc=5",
-    "fonte": "Folha de S.Paulo",
-    "data": "2026-12-04T02:00:00.000Z"
+    "titulo": "PL do deputado Marcolino, que combate fechamento de agências, avança na Alesp",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNS25jWkozV250Yk9feEd5VGhFdGZjYV9rQ0Rpb2IxUzI3VzE3NTY4MUZRbFltT3dQcV9lVld0NVJyOTRldWJIN3p3STVMNk83bGZYUzhpVU9oNlNVb3EtSnhMcFdYY192Ul9qcDlVUDdJUmZOcUhodVctcFhsRU5sbUhCOEZFZXNVOWVNaUVqaWc2UFpoajFmcy15dl9vblNCU20zaGt5WE1nNEsteXRN?oc=5",
+    "fonte": "Sindicato dos Bancários",
+    "data": "2026-12-07T22:03:44.000Z"
    },
    {
-    "titulo": "Pesquisadores alertam para risco de desmonte em institutos científicos sob gestão Tarcísio",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY25JQUU0MlVnbWRXYzdGcTFrREZZeWFGbkM5U2QxTks2ZkhLZzBScHBKR0hpYmFBNWpfSDQwTUhNbkNPQTJsTzJSa2ExaGlEOThFbGhyOGk3TlhtNDVPb1EyZjJkcFVJd05EZFl6a29qc21zNndreGFqUFJvVVBsOUc2Vm1ESGtrX2trZWtrTHY2NmpoUFRZdU1vaVlyWUpHbnpNOUhUWFZqMl85X2d2UHAxWjNLZTJVd1BTRVliaFc2R3I0Wk04Zk1OUnVmZndyOGc?oc=5",
-    "fonte": "Plantão Brasil",
-    "data": "2026-12-03T23:49:14.000Z"
+    "titulo": "Campanha de Tarcísio teria recebido R$ 394 mil por fora; deputado pede por CPI",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRGRIajRkMkJOUFN3WUFSMThYOGktN2kwTXJtSnFiNHpkcnRxT05VbUdfUUdhNmZpd3VTWkw2MXhkTE1ycVptZXo3NERzYnVIMGNHSThleE9FNlNKZUZsT28xUnp6YnpPZ3NKRFJTZ2VncDg4aTdYcDNKN0UtdTVEVjJwVnZsRExCUkJ3ZFE3RnM2TG52QTNkWlpjMWYyeE5yQ21FdllHb3lwTFJWNUVrbzV6a0w?oc=5",
+    "fonte": "Revista Fórum",
+    "data": "2026-12-07T21:57:38.000Z"
+   },
+   {
+    "titulo": "Valdemar leva dois parlamentares do PL a encontro com Eduardo Bolsonaro nos Estados Unidos",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUFVFX2RxR2ZURi1lSnZsY05CODFxbUxFX0F1RWdkc3NfRUprYUFfQnFqTjhlWkdpR2RHMXQxZElibTNzcVRwVVFla2JBUzk1ckR6Y1pabVBSdnBsRXZFRWtVNUlGaEdfcndJU2xfNGZUaWlfRWFoMFBMSi1UX2c4QWttOHNCdG9aRTBiQWF4RVdXLTJNdFJXeEVpNGJKRlBVZHNLWDFpeGtRa0lhZ0pBYTBLMEtabXhFdmJHZHpOaw?oc=5",
+    "fonte": "ContraFatos",
+    "data": "2026-12-07T21:34:48.000Z"
+   },
+   {
+    "titulo": "Gestão Tarcísio desiste de leiloar imóveis ligados a institutos de pesquisa",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSHF0QXNwUUlhVlA5YWFIUVZlYng2WS13QzJ0RWFZcjYyYXVCQVExemVXby1VeHpBRUFuNXdJWGdCbXVrTFN4WlFFbjQxdVBjRzAtWUhMTU1RQ0lCaHVPcU40V2xoMTRHeWpLTHBrMUNYdnRLRjVDMk5VUklweno3VEg1a0hrXzNOTmhyV1NnV1BhQXdDX3RXRTQ1bWotQWZHZW5KeldKTUYzVnBuRzRNVkp3?oc=5",
+    "fonte": "Metrópoles",
+    "data": "2026-12-07T21:29:00.000Z"
+   },
+   {
+    "titulo": "Governo de São Paulo retira áreas de fazendas experimentais e reduz lista de imóveis para leilão",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZmlBSVduODlYdVdyU1JaOTRwTFFDbUxaQVBkQjdqSFhHRUZMenM4VG1qQ1BqWGdtYjZiZ056aW52cEtfWklIS2ZFR0xSQzI5dnVXc211SjNTWFkxRTdyM19jdG5xYUc3Z0M4SDhpSUZONVhZRUJhN3lmc2xxdGhhSXFLNTUwcGhEOXNwLTI5V3d3MDZyZmFBakZ6U2dsajNGbGNBcGRWQWh5UFd0RE91QjIwLVRXbFdZR2FtRzRFTU05Xy1RV0JhVVRsSXVQc1dEU3F5dG5sSm4?oc=5",
+    "fonte": "MT HOJE",
+    "data": "2026-12-07T21:03:00.000Z"
+   },
+   {
+    "titulo": "TJ-SP tem nova turma com 99 juízes; 19 são negros e 37, mulheres",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQmdLbXc2YU1DZWpGSjJOaXNWbE42ZVJ1azhYT2dlMWtyeGlERDVXV2xmN1duVWJ4MFlFZ3BVazhER1IzZlZLLWZqU1k0T1hSbzVjQjZ5eWlSMXhfN003YVR0dlRaZzYxMW5aNEVESGlaVmtzZkJiREhlalVrMl9RMVZud3h5RTQ4OEVpLTlfMGQ2b0tRTzY0VFpHd2lWbXdVUVU3dGYwWUp6amlZT0tOVFVaZE8xaHlRVWhKQ0lwTEFmVDZMLUVmT2hYUUPSAcwBQVVfeXFMTUJnS213NmFNQ2VqRkoyTmlzVmxONmVSdWs4WE9nZTFrcnhpREQ1V1dsZjdXblVieDBZRWdwVWs4REdSM2ZWSy1malNZNE9YUm81Y0I2eXlpUjF4XzdNN2FUdHZUWmc2MTFuWjRFREhpWlZrc2ZCYkRIZWpVazJfUTFWbnd4eUU0ODhFaS05XzBkNm9LUU82NFRaR3dpVm13VVFVN3RmMFlKemppWU9LTlRVWmRPMWh5UVVoSkNJcExBZlQ2TC1FZk9oWFFD?oc=5",
+    "fonte": "G1",
+    "data": "2026-12-07T20:05:27.000Z"
+   },
+   {
+    "titulo": "Orquestra da ABECAO é indicada ao Prêmio Inezita Barroso",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPR1V0cjdRQlAzeEhtdU51bnRSeFUzcjVkbFdaQUNmWXBfMm5jbFBJQ2NCSng4UmZPOEM3Mm94cldOWWNOeTlSZzFidFR5ZGlROU1HaG5TYUttb205eHVxNDNmcHZOUnhXVll3eWZFdUs5RjZydm5fRXhhY19CRFFfNVhndUdhUm1meGU0WTdpTGpXQ2tZSTlWc0tzZ0c?oc=5",
+    "fonte": "Diário de Olímpia",
+    "data": "2026-12-07T19:38:02.000Z"
+   },
+   {
+    "titulo": "Governo de São Paulo reformula projeto para leilão de áreas",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRnd6eW9md1lIakNfMV95VFNCb1ZndWRRZFhZRTNSWUluZjNseXVSN05oRW9JSEx3TnJsREJ4UTRJcmQtaVNsT280Nm9oU3JhTzhzaEtiVFJTc214d3Qza0ZpRDVxTFkybF9MZUJNamJJMzRiQXR0cUt4RzBMVkxNdDc0ZG81SWxkdUxPLU8zMTh4QThIbHFfVFhpQkdwRzdSU0QtY3Q0SQ?oc=5",
+    "fonte": "BOM DIA SOROCABA",
+    "data": "2026-12-07T19:05:00.000Z"
+   },
+   {
+    "titulo": "Alesp propõe manter congelados salários do governador, vice, secretários e deputados para 2027",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcC1BSU9Oa2c2RWo1T19BWG5QNlVxa3pYQWlid0VQMElMd3cycWo4LS04LWl0WDBhQ3FCTXktVWlzZzJJZTNoa1ZDcXA2NXh1VHBTWUV6MU9oT21fNlYxYWhJbC1ib3F0bGh2UkgtNWxGdXJfYW9ELXJQbHg3UFJrZFhnZnJIU2JnczE0YUgzNGdLVWEzVnlNUUVXQlBjbVRjMHhBX1JOMGZKZDNvYzlwdXNBRHl3UVdyem1URQ?oc=5",
+    "fonte": "Região Noroeste",
+    "data": "2026-12-07T18:20:00.000Z"
+   },
+   {
+    "titulo": "Idealizador de escolas cívico-militares critica voto de ministro do STF para derrubar programa em SP",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQY25FLTM3RWdZbzJobGcycURwemVBWjZjSjdTbmNWUFNLX1huMG9MdVJHUWpKbFpmTTdhY2FfQlRnLUVKN096S29GZkdFazNROE4tekY2UWk2ZlRDcDFrTkFRYkdNa2RNMGt5d3BaODh3SEpxbHpVZUpqNkpTalF4aTFOMkNxSW1LWUVJeWVteU0yV0c3aHB6VWptQVNUT0g4cEFLQ0hycE1nRERaVFQ1UVZwMXJ6YW9CbjZyNG5rVG9XbWg1WXRTN2VwSmVsNTVJTVlTd2VXdkdSc2xGNWc?oc=5",
+    "fonte": "Assembleia Legislativa do Estado de São Paulo",
+    "data": "2026-12-07T17:46:00.000Z"
    }
   ],
   "missao": [
@@ -473,6 +473,12 @@
     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcVNKM283RFBIeHNXUklzbVN4dE4tb3dVWnVkX2FXYW9zalc4RTNIemJXMlozU051TzBBYmdDM25XM1Z2MDFxTzlnMEFORlNzeXN2NGJ4angtLTNsTkUxYjVxTWhsdHlfS2VITmFNTFVhS1V0TE9yY2RoSEhzd1V6Nmln?oc=5",
     "fonte": "Intercept Brasil",
     "data": "2026-12-02T19:49:47.000Z"
+   },
+   {
+    "titulo": "Missão expulsa candidato que enganou petistas para recolher material de Lula",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZ3EtZGp0SEdhX1I1NHFtSVBaSG5CMF9lT0FJOHRGWTdocDlnUXpTMGJGQklxTWUtMExMbDdJOHVEQU9ENXA0TGdDUEhLMURlczI1OFFhSklaYmxRVG4zOXg2NzR4c2F4c21TRkZtMjFYUWRlRTR6NG9acnNWRDB1RGVRLW5NWnpyeEE4Y1RIN2dPSEd2MnYxOGtSbFdmcmlsNTEtRjl6blI0VF92QXJDUGhwNzBmTU9MU3NzRXoxT1J3dkxRYnFJWnN4enZhMDg?oc=5",
+    "fonte": "Folha do Estado",
+    "data": "2026-12-02T18:05:00.000Z"
    },
    {
     "titulo": "Missão rejeita rótulo de direita, admite erro por memes na política e reforça Renan Santos rockstar",
@@ -499,102 +505,102 @@
     "data": "2026-12-02T07:48:33.000Z"
    },
    {
-    "titulo": "Partidos registram maior entrada de filiados em 12 anos, mas só 3 de cada 10 integrantes são mulheres",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZjE0Y3lyaUFqUTNOUGZzN0hYQy1ULTdKT1V3dFJpUE94WWRZOFh3a0x5YXFxZW5rdUNQaUp3MTJmcUt6UU1teE9lUUUzWnkyMjA0MlAzRDlka2VibHM5cU4tTGxIdDdHZWJhLVZWcmhuOEd0UXhLaFBjNldyOXRaU1NEVlY0RlJjTFE3Wk5Bb2hrX1pOWDRRQ1RNUk5FX3NuYVhmYkRYRklEOWhSOEx5aHZxcHVwMTlVM1JpZVFGZVF2Z1dfU1JsTV9xeGpOQQ?oc=5",
-    "fonte": "Folha de S.Paulo",
-    "data": "2026-11-30T15:30:00.000Z"
+    "titulo": "Missão expulsa candidato que fingia apoiar Lula para desviar propaganda",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa0hPWDMwdEo0NXg0Xy1YR2t6SFhDZllMbnhWM3dCcEtaN3FMTi00dXRZOVRWc3Uzajl0LUtpVDg3NllBNzVUUXBPcFRsRDNoRk9kZXA5VjBwUF81YXdYY3FmYjMtOG1weFByZ3U1Qk0tRnpnb0FNQnNUSVZWZWZPQ280dkQ5RHBhMXZmVklGeWxjcFVKaUFMWnpwMjVFVm1yNHJqMDRBVHQ0b3lS?oc=5",
+    "fonte": "Metrópoles",
+    "data": "2026-12-02T05:30:00.000Z"
    }
   ],
   "regiao": [
    {
-    "titulo": "Alto Tietê tem mais de 4,9 mil vagas de emprego nesta quarta-feira; confira lista",
-    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNdjFiYUFhRHEzc3J3cmdNNlduRjRUT0xwckI4R0hyZTJSOEFOekdEc1dHeEtDcWVmT0s4S19lSmdQRFBITkVhdV9fYjNDNnl4WjhaMzg1X3BSWEFyVmxpMTRIXzgwV29JTm5ZNUxtV2Fya3RtNUZ0MHE4OTZLakxYbmlkSjJjZk00ZmFjNGZsN254elNHYkQtVlZUNGh2V0lCVE5lcEQxRGJ3ZWxpMDdYRG5aYkFjNVgyeVpRX0Vydk5kTVJaQWUtdDF3S2YxbHd6RE9aLWFGUEw1WWF0SWhKWFdLclVCY3RlSXZVTzdVRmMwOFUyRS14UktJOUwtZUlu0gGPAkFVX3lxTE15cHBwemY4TjVoeThiMDZDS2REcV9wYWFSWkJ1NlRIWEFjV1BSaFJneDNFTjB3dHI3XzY0RUhxdGlPeUVodk02TldiNnNJQ3otbWdPdUpwM2RhRWM1SV9jZW00akFoWnBMbDZyRnRBRG9BV3VXODROUlhzUnM4ZjdBeHE1UVczNTlnQVlXSTlIME93V004RWVhR0pOS3FvSnU2aE80X0NObFlBWW5OZ3ZxQUs1MDBKVTl5UV85R0NWa2xBalQyRmpIOTV0dC1EeVdNczBKZlA3V2JaaHVlNmk4ckczZ0FQRlFlVFVUNGJWWnZmR0FXQU9fQ2J1bXB1elJEM0k4ZjVDVWdlTjhxSGM?oc=5",
-    "fonte": "G1",
-    "data": "2026-12-07T10:07:05.000Z"
-   },
-   {
-    "titulo": "Cidades do Alto Tietê registram cerca de 4,2 mil oportunidades de emprego",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWkNPWnpVa2lKNmlLN2luRjBsNTVGcWgyN2lCbHNKc1VZRVBBMkIzYXFBYmpESVg2TmpoU2ozTjRuX2F0YmU5b2JfR19WOF9uUVgybDloaTVvMU5FTDVaVXc4b2U2OGlpdkh1a1ozb3RBR2x5eXdRZHZnd2xNLW9tLW4td3lzd3B6a0x5RkJrYmg0bUJPRjhJRm44eWgzTHI5dGN5akdlc3FNNzZYSWR1eWxVTHRNUQ?oc=5",
-    "fonte": "Portal News",
-    "data": "2026-12-07T06:00:03.000Z"
-   },
-   {
-    "titulo": "O Museu Mogiano – Casarão do Carmo, em Mogi das Cruzes, recebe, até o dia 31 de dezembro, a exposição de presépios “E habitou entre nós!”. A mostra, inaugurada na última sexta-feira (4), tem entrada gratuita. A exposição reúne presépios de diferentes",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5HWmYxZUNvS00zblJlRGIxeE9VN1R1UkZZVTlWR2E2dmZzbmhOUE1fQkU5X1dCdi1wcFRRa01lNjhESmpzblNwc09vWE9OWWMxZWc?oc=5",
+    "titulo": "A Prefeitura de Mogi das Cruzes anunciou, nesta segunda-feira (7), a abertura do processo de licitação pública internacional para a contratação da empresa responsável pelas obras da Via Parque, que ligará a avenida Francisco Rodrigues Filho à avenida A",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE50MWtSZkk5TXVfWGIyLW1pZDRJbFhjZV9zTmhsRHVvTVNhY3lHV2JKTkxHdmdwMDA2MnVqNTdVc0dGbFFjNGJXcTNJOFBOZmpja1E?oc=5",
     "fonte": "Instagram",
-    "data": "2026-12-06T20:24:13.000Z"
+    "data": "2026-12-07T23:53:38.000Z"
    },
    {
-    "titulo": "Natal ilumina cidades da Grande SP e do Alto Tietê; Veja onde aproveitar as atrações",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX1J1V0lNdkJlc2pqazlqRkpRalJDZVdEaERkMng4Q21rdk9VdXh6d29JUUI0X0JkZ2tkdVpTSWxaTlhRQmdQamhfZ2NBTDFtdUZlTHlnYmgxbzVSVXdQZk1ZOG8xNDZrX0FDRHVzeHA5YkxKdl9Nc0ZsbzlkcWltam0xeVFBX3lERERxR0FVVlZkV1g1Y0RDdk5wU0psQWk0RmRKMkpLLWRtdw?oc=5",
-    "fonte": "Zero Hora Digital",
-    "data": "2026-12-06T14:15:30.000Z"
+    "titulo": "Alunos de escola municipal de Mogi comemoram formatura ano com passeio ao shopping e cinema",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWThSajNiOC0tb3ZxcGExV191MFNuVDFwaGpUdlR5QXNxSGtoT0RQenRsWi1HY19Va3VfMFVsOFo0Q0JjeFFnZzZpZHVxRFVPaVNzVzVNSlJLYjB4bGMxWmF5REVGVFYzMm1pcm14UjVHcXRNVVlVa2dwSmlNcnBoWEcwOUZZRzRUM0RscXBFWDhKZ2xtWktoR0RiQW1aLXZSbDlxZUJBWjU4cnotTUhGTnRxWlVodkZqVG8xUXZsR2k5YUU5?oc=5",
+    "fonte": "Vanguarda Alto Tietê",
+    "data": "2026-12-07T22:55:52.000Z"
    },
    {
-    "titulo": "Magia de Fim de Ano: Cidades da Grande São Paulo e Alto Tietê Revelam Programações Natalinas",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObjREa1lxNFY4TUxrcUhVenhVZkhsWkhIVXVyOFh5bFJsT1pTd3Ryajg5NmJRTEdUdE54eDRJVUxYQWtScU5aWkhYRWtCS0NzNFB0d0VrNThxQjV2cFVqZWlKQmpWYVFtVDNOd2xIWFU3akJKeWo2OEkzQllfdHNyNUxpdGxPV29mRmFacFhXVDNYU1hCcWZBMDBKemhTMl9BWnI3eUliMW1OSy1ldzdpMU02ZlFaVjhLemJ5NGw0Zm5wdkdfNnpVU1pObEJacjg?oc=5",
-    "fonte": "Jornal Digital da Região Oeste",
-    "data": "2026-12-06T13:50:56.000Z"
+    "titulo": "Suzano conquista 3º lugar no Estado em ranking ambiental do Programa Município VerdeAzul",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMkZmM0x5bGtjY2IxNkZZUjN4MkRqaWM0bmhuclBwLWlsTW9Fdk0zSThKNTZYZDRVVVV6TnB3by1lSTdEeVlfRjFmZTM1RHRUNnFreFpCZDBLcGJjRkJWRnZVZUNFcGtiaTdlWmx4WEVyMjFPR2RtTm1pckVkNE5yb1RoOE10RkRlelY1MDJRZkdmSTQxSE01Vm5KeHdWR2VpWF9MR0FRblZNUTBuYXRfSVRMVUdxY1liZEpkZ0lJTGg?oc=5",
+    "fonte": "Vanguarda Alto Tietê",
+    "data": "2026-12-07T22:15:44.000Z"
    },
    {
-    "titulo": "Cidades da Grande São Paulo e do Alto Tietê entram no clima de Natal com programação especial",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOelpCUFBQSWxYYVNIWnBra0F5b0FVQWNISENWbUVGanBTcVBFanBadUtYdi1qWmhSaXRDQnh2VURQZE9DaGZzS1lFM2lER283V21MdHh3d0hDUWgwTXN6YVpoQk5oRksycUJNY243aVdPaWYySTJabkhOdFprMWdnNA?oc=5",
-    "fonte": "agenciasp.sp.gov.br",
-    "data": "2026-12-06T13:26:14.000Z"
+    "titulo": "Operação Natal Mais Seguro reforça policiamento nas áreas comerciais de Mogi das Cruzes",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRkNUZEhLNnpqeTVRelFQeTB4MFFvZzJ1WnN0N2x0ZUM1cGMwX1FCX2l2Z3BzUVZXTDNialV6TzFaTUJXOVc2Qm8zd0hGdlYwVHhYNXJMZFp5ZHFYM0Y0Zm5aeXpHTmhwbjJqelYwRUY5aGotcG1EUFJFb2V5OEU3LTJ0RC0tdlFYRVBCOUJya3VnLWFkUnJNcEVRNUlSVE9nOVM1TWNUSm5MQTVhSjZGUEh1Sk9hVGwwVldaZ3F0WQ?oc=5",
+    "fonte": "Vanguarda Alto Tietê",
+    "data": "2026-12-07T21:40:37.000Z"
    },
    {
-    "titulo": "Vigilância Sanitária de Mogi das Cruzes recolhe 5 kg de ampolas de anabolizantes clandestinos descartadas irregularmente",
-    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOenZjMWlEZUNXeWcwRWR3Tkt2ektWZ21lUGVsWnJqRjRBSmJKZ1JaSGNRZjFuMEhSSTBYQ1AzbU1rYVItTXpGakVqd2RyOC1KVlI0TWo5THNCcWt1dE5hUWk4MEdJMEIxM2FDbElXakItUnZrT1NiQTBycmZ3RXJ4OEVHdEFQUnRCeWYxWm5OdXZhQThnRFpYMTlpQzl1ZDBBaEV3eVJjYzZXQ3VCbDQ0TlJJZThhLUJpM2ZxdWFlQTZ2aXVoVHV1TXdkRVJVU3h5c1hJSTNlUE1IUlZseWNuVkZyOWI3R1Y3TmJJdDBqN3FCSEdrNk9sRg?oc=5",
-    "fonte": "O Diário de Mogi",
-    "data": "2026-12-06T13:14:44.000Z"
+    "titulo": "Mogi das Cruzes prevê mais caçambas nos ecopontos até o fim do ano, após críticas de moradores",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOY3o2LWhZdFZETEd3X2ZwNEYzNW95TVVMQlh6YzRkUEtPLW1wV2FMUFJySThTdUw1M2lha3Z3SDlDaTZmYVBjaC1EeDE0RXBsOGU4b3lGWk1ISDVqQjl0Z0tzajRnYlJvbWJlMXdmcXNsZDlKUmpRa0dYZFZpdGxnNkk1R0NfOWI4M19ZaGhjRS1VZmxVNzA0VzRlUlBwVW9GZTZ6VHV0SGo5Y1k3UkotWnpsRnA1S01PZlNQWHVHRXhYdWlCZzJv?oc=5",
+    "fonte": "Vanguarda Alto Tietê",
+    "data": "2026-12-07T20:35:24.000Z"
    },
    {
-    "titulo": "Alto Tietê supera média do estado de São Paulo em políticas para mulheres",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRk9ENVd1dlRhV3VRWHhFNzBEVGo5eVlRekx5VzhyTDV0eUd0TUNhdmY3WHlHR1BMdG8zUmsyb1lyRmszY05jNEdycF9FTV8tUF9WQ3pfY1hTeDZPbGFCWUxzNHpFRXE0M2E2OERNQzlndEtQYmlqYXpIUTRobzlRYUdpVjlEbDNLbmxwYkdjeGZkeXM2dHExb3FTZE81Q0pqYkh3Vi01OFNybTEtRGdN?oc=5",
-    "fonte": "Portal Gazeta Regional",
-    "data": "2026-12-06T11:00:57.000Z"
-   },
-   {
-    "titulo": "Coletivo REAAT amplia ações de conscientização em Mogi das Cruzes",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMFl2SEVlYkZ1aGRFUjVYMnZBV25xUGFVaEJqbWtQdEZwU3dCRC1qX3RDMTdKTlVGeU1pTF9KSVhWYW5hbVRQekhoUlM5Y1pPQzhNWDhTT0hBUE5Rd0VXVjJ3VGxsbmI1VEVuZzhVbXFJb2IyUi1CXzVtem94bGxXbnJhZ2tKamFZN3BkNGwtU2VXNmtmTE05aDlteTVGS2dhQkpRZEFiMU1Xck0?oc=5",
-    "fonte": "Portal News",
-    "data": "2026-12-06T07:00:03.000Z"
-   },
-   {
-    "titulo": "Segurança",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1qdkJJN2tFWjZLYTV0cUpldHJCTWZJY0lBOVZCWEFzSmJUdVpMaEZzNGZUUjdXcHBHRGdocEdrTXJPX3lQQU41UnQzS3ZBQW5aVUhtck1Ld0V0c0dkVlpkU2ZIRWk?oc=5",
-    "fonte": "Portal News",
-    "data": "2026-12-06T06:40:03.000Z"
-   },
-   {
-    "titulo": "VÍDEOS: Tudo sobre o Alto Tietê | Mogi das Cruzes e Suzano",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSDBvcWhVNjQyektKV2h4UjlYMjRXT1pwR0Q4Tk1waS13Sk9sY2NtZFNsRDNwaU9hYmozcjk4dTVVOFJJb2lGN00yeHdtTUo0ZEF3S1pNQ0VURzM2MWNMRndlcGNFblBUd2J0dHRzS1ZYZm1fN0hXOUZScDEzWGhJd1VEYzV0UnU4bng5WF84RFEzWXN3R1NXSzZqdEM1MGlxeVE?oc=5",
-    "fonte": "G1",
-    "data": "2026-12-05T22:00:00.000Z"
-   },
-   {
-    "titulo": "A Vigilância em Saúde de Mogi das Cruzes acompanhou o recolhimento de aproximadamente cinco quilos de ampolas de vidro contendo substâncias anabolizantes de fabricação clandestina, descartadas irregularmente em uma via pública no distrito de Ce",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Nb01EQmh0SjY2M3RsOFl5YTFtLWFtbFdiQ2tBZGRCREo0ckFhLW0yMEtpb2pxRjdzZTcxQjVQWUdLeDFSUG55LUFvWUk4OUc3NUE?oc=5",
-    "fonte": "Instagram",
-    "data": "2026-12-05T21:55:58.000Z"
-   },
-   {
-    "titulo": "GCM de Mogi das Cruzes prende dois acusados de furto de moto e dois procurados pela Justiça",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVTA0eDcyMGUtR29Nb3BMOVpWY002U09aTEhwUGRDa0tBUk1ucTNyTk14cEszb1NabkpFSVBSRTlJUmI1WHFmMlIyWkdaWW5wT1JFb3FYT0JyTXY2b3V2Q0ZFdlpZVHpIa2NhU0lCcmRneG40dW9DM1VjUWFKR1loc2NURmlPWEJRVlR3UnpOT0owUGhuSFQzRHUtZkIydmM4NDd0OVhFdVhlbllLaUxZT3U3eWFLb040NGF1M2F5VVBqRjdy?oc=5",
+    "titulo": "Bazar de Natal em Mogi das Cruzes terá artesanato, presentes e praça de alimentação com entrada gratuita; saiba mais",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQX3NyU2dBV2pCekZSX3RoUDU3ZzJjbjF3R0VQbFAxSGNoYXIwbTNSOWozZmt3T2hVdVNZY3Nlc0NPTGFha29rZnJkMUFXSDlabHpjbkViNVNZZTJOQV9SLXdSYlF0RjlMaHVEakJJNWl0VDl5Y1RFWjhzRnYzTDcxclhJRWtpTTdBN0VhXy1IMVhFR3N0dWZSY3JqUDlzb1dSWUhHZkdSU0RjSzJWZkNtY1laSzZ0b1BVWEt0UFZNQU9rMFJCOFpOWGNKSm5NMG9aQ1BkNnZwb2NxR0w2YUdoSGIxMA?oc=5",
     "fonte": "Hoje Diário",
-    "data": "2026-12-05T15:30:08.000Z"
+    "data": "2026-12-07T20:08:35.000Z"
    },
    {
-    "titulo": "Mogi lidera no Alto Tietê, mas quatro cidades caem em ranking que avalia serviços públicos e economia",
-    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPMGoxVDlHQjA4Zkc1Q0Nkc051NTJ6dlR6b0U5dzI2bnlyaXBQaDdTbEw2NTE1SHRaRlJ3TERQcGZ4WEhzLVFtOXJvbGNmVEpBWVhrWmhkUTllcnkxSElMNEZaWTNDT2x0NmZDTjZGcG1uUUN6M2ZOTkFvZjRxSmN0WUZlbGhVcFJTemZacVZHM1FEclVQV3FPTkpUUTlyVDRGU2hvV0thZXpvVUdkeVpsdTc3bGhad2pVYWxlVjMwUjNCZmF5cDd2dzh2R2hfcmtVTFA1YWZvQW9SelB6ZnliTFlHenNxZV9GR2N2QXdad3RPbkVWVjJXZzVrdmZTNERRaUHSAZACQVVfeXFMUFB3YktydEFkd19sSDVRTmhPTWtDZGctMWRvX01TSnhIbkRMTlczRkFsVGhIRHdmWktWQ2Q3aThRTmZKYzk0bGI4VHRjeDJ4bVZtUnRJQnRMUUx2cmJRdFhEMVhneUNoWEVISXN5Rm0ySlVKajJMaVJtZGxNeHBETWhKTkJ6WkFad242aW1LaG9PVzh3eHJSaUw4ZmpyU0lobW1aZDV5Q001WkJ6czFVSjVoLTRrUUJldU9Ydzd6LU5NNWx2QnpZTjY2TlZoSll2bjBpU2JnSWVVMXE4LVNVWGk5ZEpiUWFOVkNEMHhBR0RPM0wtX3YtUFMxNDJiQjgtUmtBWWVuUXlXVElmblI3ZUY?oc=5",
-    "fonte": "G1",
-    "data": "2026-12-05T12:16:38.000Z"
+    "titulo": "Homem suspeito de roubar corrente de ouro de idosa de 80 anos é preso com joia na boca em Mogi das Cruzes",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQM1N1dmk1dGdpVmM5SEpGQ1Nqd25JZWhmZm9HVW5fYnJMeWRRdFMwWTJ2TE1LNXl4ajc4ak4xeVV3bWx3UUI2amhXTVR2T2NHT3V0NDdSYVBfTW9pVFd2UXkxQTZnVGtRQlVmVnVfUVVMVGpKd1lyeUFWUmo0ZWs3cGNXSUpIS21jQ3NXSk5Cam9hNFluZzhGNWxBQVNCRTBGVlVDNWVHaDFSWnRUdmVuYXNSYzVJckpmdFlyVzRJNXdPR0ItXzUzd1U4cG9kS2FROTBiN0d4MA?oc=5",
+    "fonte": "Hoje Diário",
+    "data": "2026-12-07T20:07:01.000Z"
    },
    {
-    "titulo": "Mogi das Cruzes conquista Selo Paulista da Longevidade, do Governo do Estado",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVENuSGlKSFl1dmFNRHM0dHRCbzhPSFlOOW1TVGtVS3h1VU1IZG1fNXlDNWFod2NlcGtuVDZvZEpvRHUtUEl3Zko0Qk4wYWRhWVN2eDhJRGJxeV9yTW0xVUx4VmRpa3RUWGJKZExqazhRXy1FZmJoYXdzYjZ5RkFHSzBnTlFDR2hiNnZiSG0wa3BrMjliWVc2c2h4bklwSzVfM0FhTFh4QXBSWVNiZFJNeGxuUDdjNmFV?oc=5",
+    "titulo": "Frota de carros do Alto Tietê cresce quase oito vezes mais que a população",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYXdQWEQ4Z1Zrb0NSSFVMMFFybS1KRUZDNmlDNkh0aklNSlRscFJoVkc4Z0hZQ21fRXdWTWJZUEozZVdOdjZDYTF3YUJrdmdFQnNZMmM0d3JhRnlwbmdQWFp6Mk16MmRVdDVZNG9vUEV6RGJSVzFLSGI0ZjYyUy1qUVpkY29xZHJhN296VjBsb21tdGlFOTV4N2xTQmlKUkZQ?oc=5",
+    "fonte": "Portal Gazeta Regional",
+    "data": "2026-12-07T19:16:00.000Z"
+   },
+   {
+    "titulo": "2º Festival de Judô em Mogi reúne 170 crianças e arrecada alimentos para famílias carentes",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRGVRT2tLa1ZWZHBQdDFPeDB6RzJ4LUpPUlpZcDFqWlROTTZMUC1Ua284UTd2eUdpT1QxSnEtWVQybjlEVnR0NUs0Ukg5V2VJWVRPcVNQZWZ4TFlxWldySmN6THdYdXEyTkR2OEE0ZVQxa1drcGh2TDR3d2lMdktOdHR3dnNaNUt1bGR1c2ZwSE9TZUxfOHptYS1TVjYtYjFsclN6S1hic25ObjBUZFAwR25nVlZseUVuQWFUbXBLRm5ldGc?oc=5",
+    "fonte": "Vanguarda Alto Tietê",
+    "data": "2026-12-07T18:59:59.000Z"
+   },
+   {
+    "titulo": "Chuva provoca quedas de árvores no Alto Tietê; ventos chegam a 74 km/h na Grande SP",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOellZTjVWeFVxWUpmZl9WMnBkUzZiYWFMLTNxOVU3a0lDaVlOSGlWaFVBQUdzeEtDT1JqcUh3ZlM5TlpLSVFqNHFkNWh5amMwZ3BPNlZfbVhweWtBQ3F3T1g3WVlZclFvZXAxRlpuUkw4RUhZZW93eHdaNWdNd3ZyRHNiSGdUcWwtbUlqcHZUTlpZcGY0SzhtcnJ4SFBVZGozQ29laUhEMTZqRzd1SDlZaDZKWTFpUTRfak5pVFJMczc4Qlg5MW43V0lVZzhRcHhnUXVQR0VB?oc=5",
+    "fonte": "Diário de Suzano",
+    "data": "2026-12-07T16:49:00.000Z"
+   },
+   {
+    "titulo": "Grupo de trabalho do programa ELI apresenta Plano de Ação para a região",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeGpPaGZZMlktOEpQbHc5YnVIZ0w4elFod0h2UURJX3RXT1REWGZ2SGNjcWlLbHA0MUZma2pYRmJGeDc0QVUwR3lnQkRUQzRLWFNQWUM3Q1BaeXAwQ0VFS1JQUlhYWXc0c3FQOGVpVUxwbXVyRXNaRjFtT05fNkI4VUlCTzFIc1ZFbUlyRmdtTGVtVHoyUG1BNGtUZ2Y1TnFXcmxJbG9acFM1cnVfMUF4YnZqOA?oc=5",
     "fonte": "Portal News",
-    "data": "2026-12-05T07:10:02.000Z"
+    "data": "2026-12-07T15:56:26.000Z"
+   },
+   {
+    "titulo": "Estações de trem em Mogi das Cruzes: conheça todas as paradas da Linha 11-Coral",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVDFJWnU2cnZidTZLTTNBNHFzb1RaU2t3NXR1WUpUZldiNF9sNU40V3BtcGVZcU9XREFKbEFfb3FGNTdEWHVPa0E4WnBieFNZMjFLeUFITkQ4djlPZzRSRnJWdUJkS1NZVThpZjVwY1RhOWNaTF9LeTJwb3NGRHV3VQ?oc=5",
+    "fonte": "Mobilidade Sampa",
+    "data": "2026-12-07T15:51:08.000Z"
+   },
+   {
+    "titulo": "Instituto Bauducco abre 40 vagas para Programa de Formação Integral em Mogi das Cruzes e Guarulhos",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeGo4emRTMWc0bUozMk9yRXB1alg5TThRY1pndkJnN0xtMmN5LWgycjRZZVc1aHNlRG5VZWtJNFNQcjdrckd2c0NhMXJCZFhZbW5kVjZrRi1ibUJSbEZ6d20zblFGeUF5NG90Y2hKMGlPbndpQ1hXVDdXRlVXcUFTN1BFNV9vOEU0Q2JxUDFhYzI0YW12ZEMyMg?oc=5",
+    "fonte": "Portal Gazeta Regional",
+    "data": "2026-12-07T15:31:04.000Z"
+   },
+   {
+    "titulo": "Desproteção anunciada",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTS0yYjd0cmRmNGg5SmRLRVZhMDhrUmdFT3daUWpFTHJhMTZCUktRcDNJOE9GbDJhSFJQVnpsN04xazd3SUxfWktvTzlpVUlFM3p0LTVwLWZIRXBqbjY5eFVKNHhqLXpUaVFDbFBEaGcweS1fSVBlU21sdjFseUdVOXBCZjg3NTYxTzQxV0FkaWZUVHh6cGhUeEtR?oc=5",
+    "fonte": "Portal Gazeta Regional",
+    "data": "2026-12-07T15:17:02.000Z"
+   },
+   {
+    "titulo": "O Galpão Arthur Netto, em Mogi das Cruzes, recebe, nesta terça-feira (8), a segunda edição da Mostra Jovens Olhares, que contará com a exibição gratuita de seis curtas-metragens produzidos por alunos da Oficina Jovens Olhares de Introdução à Produção",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GVXFVaWFqczFDLTh1Q2pvRWdRRHlDTFp1SkZzejhYbGdjeUkxQ3JWbXlFb3dEaGNsWUhuQTlscl9Da056SHotR2k1SU11SlFQb3c?oc=5",
+    "fonte": "Instagram",
+    "data": "2026-12-07T14:22:43.000Z"
    }
   ]
  },
@@ -864,6 +870,18 @@
     "resumo": null
    },
    {
+    "titulo": "Alzheimer Disease Neuroimaging Signature in Older Adults With Epilepsy: Associations With Epilepsy Chronicity, Biomarkers, and Cognition.",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43148117/",
+    "fonte": "Neurology",
+    "data": "2027-01-01T00:00:00.000Z",
+    "autores": [
+     "Williams ME",
+     "Arrotta K",
+     "Bangen KJ"
+    ],
+    "resumo": null
+   },
+   {
     "titulo": "Digital Clock Drawing, Subjective Cognitive Decline, and Risk for Mild Cognitive Impairment and All-Cause and Alzheimer Disease Dementia.",
     "link": "https://pubmed.ncbi.nlm.nih.gov/43138536/",
     "fonte": "Neurology",
@@ -967,18 +985,6 @@
      "Li Y",
      "Chong JR",
      "Cui J"
-    ],
-    "resumo": null
-   },
-   {
-    "titulo": "Antiparallel to parallel β-sheet transition of amyloid-β(1-40) is promoted by interaction with bilayer lipid membranes.",
-    "link": "https://pubmed.ncbi.nlm.nih.gov/43146432/",
-    "fonte": "Physical chemistry chemical physics : PCCP",
-    "data": "2026-12-07T00:00:00.000Z",
-    "autores": [
-     "Heermant S",
-     "Paschke RR",
-     "Kozuch J"
     ],
     "resumo": null
    },
