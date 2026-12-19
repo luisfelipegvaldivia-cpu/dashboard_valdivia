@@ -1,7 +1,37 @@
 {
- "atualizadoEm": "2026-12-19T07:18:58.436Z",
+ "atualizadoEm": "2026-12-19T13:46:16.084Z",
  "noticias": {
   "saude": [
+   {
+    "titulo": "Brasil tem sábado marcado por debate sobre Orçamento de 2027, alertas de tempestades e saúde pública",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9YVm5JR0stMlpXVTBNb0VQbkVQeVJCV0ZMM293djNERE5lOHQ5ZXk5TW1vd3BhSVVrdWxTSm5leVdScmFlYWZUS0JidVQwOHVXWnc?oc=5",
+    "fonte": "Guia SMI",
+    "data": "2026-12-19T12:45:07.000Z"
+   },
+   {
+    "titulo": "Wi-Fi Brasil revoluciona atendimento de saúde em áreas remotas",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wY3lBcEdBdlRlLUtjZTJkYWJVOTJlb2RVdlRMRHpMbzQyVFVPM0VnSHp5YjlzdkpwaTdQUWgxWktKSUkyLUlQN1pSaUJ3cUFTZ3JURnRKUk5TWFZWeGZiRVlvdnUwSEVCa1E?oc=5",
+    "fonte": "Capital Política",
+    "data": "2026-12-19T12:38:00.000Z"
+   },
+   {
+    "titulo": "Carretas do Agora Tem Especialistas realizam mais de 191 mil procedimentos e atendem 60,2 mil pessoas na Bahia",
+    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMWwxZmVPVkN4S1l0VVJtblUtSHllTllrTGQ4ZVBKWmxGWGdkeGRjSngyNFNyUks4azBsOXIzT2I5WmVpUGhUT3lDcmIybEF2QWI2cmh6dGdmNGttdkJPSTU0Skw0cFBqVGlsVEtleGhscVRSQzV6OVVjN3pKNDA0QTR2UEFlckhwLTNYYTVzdkNKZlRVQU9rZDdGZW5laHN3aGFFYS0zeXBsYU9xczVsYVRhWFJmSkloX2VONFZXbGxJRkQxVlBvdy15UDVQaUlreEVubENhY0Y0bnVZZzhHOVRyRFdvUQ?oc=5",
+    "fonte": "Jornal Grande Bahia",
+    "data": "2026-12-19T10:30:56.000Z"
+   },
+   {
+    "titulo": "Governo do Brasil lança Rede de Pesquisa em Saúde do Rio Doce com participação da sociedade",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPU3VjTmxNaE9tV3BISUFJLVF4M1Mwa2o3REo2dVNhWk8zTUJkS2ZkNkZBWnRzdnRzNGhOWlY3NHg5SnlUNUh4WGl4YW5ObmZfazI2cHhEX0dMMV8xeHdaVHIyVHJvbXJEdlNIRlY3eXFtTDRaMHdQSnl3S2ZHM3dwb01DRm1DT3hpLWprS3h1NjE3M1VlS3lzVmhYUWRqY2lBcW1rQlJlWTV0dGhTODFIbG1YYkczWUxtLWR5ZkdvemFmY3J6WGV5cXlPWURLZlJr?oc=5",
+    "fonte": "MINUTO MT",
+    "data": "2026-12-19T05:09:05.000Z"
+   },
+   {
+    "titulo": "Brasil distingue Ussene Isse com a mais alta condecoração do sector da saúde",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUElaOXBKTDZiV3ZuZkROLXQyZnBfTkxWbDN1dlE1b0ZXZTZoMmlUNFFtc1hvSTJjS21oZ1k0bGtCTUZfYTI5am40Q0tFMmlZZ2M3Ui1JcTRaTXhKbTZ0RWN3NEhMQlo1SkwtT040a0wweUtKc29uWFZ3YVFXOFRONTRhUnlwVGd5LUFNUnlwaWFrVE8xYWt2Ul83TERSU0xJSUJ5WXRBYVVydWdF?oc=5",
+    "fonte": "aimnews.org",
+    "data": "2026-12-19T03:55:54.000Z"
+   },
    {
     "titulo": "BioSummit Brasil: preparação fortalece a participação dos pacientes nas decisões do SUS",
     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNblV5ZVRHSjVaX0s4aGItVkc5WmxHbXNyajNtd2g3eTM3SHVYRVdFaHVFNUpzdTN4V0k5ZFlLRW1Xb2xXejNtQUhYQ2sxeGF0MmdKWVRfUE5CaVlnSXNkU21peXVOaEpiSElEZ1JIcVVTNGliOW42SmwtT2F4dUh1LVhZRVBGeUIwQmg2bzh1LWQ1dENQRmZ2S0lKb1RvSDg5OXlua0pQSGlKZXV1azZvQkEzRnAwZEFQbnhj?oc=5",
@@ -13,12 +43,6 @@
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUDR5ZlFOMUZJTl9DUVBNNTFFdDdSUVZ1RHRLMkFBVmFJYzcyVDIxRjdFUnZaSDg3QnN1QkJhTndOVmJXV2RnT1YxWU9xUjVfeTJLNTVFeW1CQm1YSkdyeExPbmhYZ0Z0d2ZWNm9IZk05TVp3LUk4VU9jM1k5Rmlna2J2Rk9LZi1aN3oxSFQ3WERyb1FadFpEckFlWnBVRm5acWZQZzNhSG40Q3JmZG85Qi05eWt3Zw?oc=5",
     "fonte": "A Crítica de Campo Grande",
     "data": "2026-12-18T23:38:00.000Z"
-   },
-   {
-    "titulo": "Governo do Brasil lança Rede de Pesquisa em Saúde do Rio Doce com participação da sociedade",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcTlPYTFaTmhVTlFXYUFrYVY3TTFwMW51VHY4ZUd0TFlnZE9FNjhVdU9KZGtCN0xraTRYSFdRQ29aSzVaU25wT2JCOVlfYjdNWUUzRUc5cUh5UlpNTUc0NWx4c2VZaTFMTHE2eDFnWllrQ3lvaXFXRkRUNkFXMEpoZjhXSkkydXg4dVhjNUZBWmQ5RlBVUEhBRlJESUdFRjVlQ0VweHNvamtoOVRrUlh1UzZWRGFMQkJub1Zr?oc=5",
-    "fonte": "plantaonews.com.br",
-    "data": "2026-12-18T23:32:09.000Z"
    },
    {
     "titulo": "Por que a higiene de idosos é questão de saúde pública",
@@ -67,33 +91,15 @@
     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRWlJWHZhdG1aRGVTeFQ4SjBoVTNveVlNTlZTWmNrR20xaHZiTEZheU5KZDZwU1dJOGk0SU4yem1KZW91X1ZTejd2Szdpb253MkxHWWlCZUUwSjRSWVVkbkJxSjEtZVdEckQ0Nm9MdHZGMkJSUmdrX2NlSzg4Sk05b3p5VzRlejMtTU90blJMMTN6eFB4WHB2S2ZTaEpEZmRqcnhkNDlIOXllOXVLbG1GN3Y0c0xodUFwVWtfdUxVNGM3RWtsNmt3SGNCWmU5U1BtTUxhdjB5SUFrR1NRckFVcFlWQQ?oc=5",
     "fonte": "Combate Racismo Ambiental",
     "data": "2026-12-18T11:18:09.000Z"
-   },
-   {
-    "titulo": "Greve dos médicos atinge ao menos 9 estados do país",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbWJMNnZ1WUtrRmpYTlU5M0Y3blpyLTR5V2l0cE1ZeDNJcVNsUGcwbmMwaFBvRHdvQWpWSDNOOHNhdWF6SDNMZC1reWo5LXFFcDNBb0J4YnJrdm9UREY3SHBfRmdBZFF2a25FRnFVbU1BLTdydkNXTGh5VV9yVzJOQTl1NUQyMllfcUJBSk5EakFTRkM0cGpONG1YcEdmNzlMbnNj?oc=5",
-    "fonte": "TV Sim Brasil",
-    "data": "2026-12-18T10:36:21.000Z"
-   },
-   {
-    "titulo": "Brasil lidera acordo internacional para fortalecer Convenção contra armas biológicas",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZ1V2a3RETE5rOHZSdFFPMHhvTnNUeFh6VGJxcmRiNWVRSnRBTHN3YTk1RkRBazByR0pyaHl2elVHUUlHOXM1S2doZGlzbEFWUjYyMG82MWlyU01aM01ZbVdpTko2RzBLd2JRRFVZSE4wR3R4cVVLRERveWtSVHpPZlJ1SEptVEsyckJteHU0NzVXck1jRUdYTHF1ZXNaSm9fdlRZREdDakhCRDBlWHVYNGk2OUM2TTNjUjdiTm9mM3JFbTZKUHc?oc=5",
-    "fonte": "Diplomacia Business",
-    "data": "2026-12-18T08:21:57.000Z"
-   },
-   {
-    "titulo": "Embaixador de Ruanda no Brasil reúne-se com empresário para fortalecer relações comerciais",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQamRnbDFrMU1rY01kVW94dXZQZGphUmRGSVItckQ0TlQ4VlZOVklCZl9udmk2VFpXUEV3a3JZMVlFRktMLTJ4WVBvM0p6Y25VN2kydXphcWRPTUNlM0VRZWNsbXhPWTFqdnV2OGRTUmd3QzYyU1ZTMm5sc0FrMHpxeFFZaExSYm9HLVdKLTB6ZUpId2FTcUJweDFyTElKMlc4UWRKZWtaWkQxZzBJV0pBbk96WEptRGI2UTdMWlJkajdEX2J0V1R3dWZuMTU2dw?oc=5",
-    "fonte": "Diplomacia Business",
-    "data": "2026-12-18T08:21:57.000Z"
-   },
-   {
-    "titulo": "Etanol de milho brasileiro entra na pauta de cooperação entre Brasil e Quênia",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaUN2TTZYZU1BbTdjam9GRjBrVUJWblk1YXBxRVlpdWg2VmRqVjJMcVVjMUNWcm1POWpENmg3bEE1QTlNRUNWSW9xUVVFajVRRTdWVTBnT3MyZEk4emg2SVFOckFvdzg4R2dybEI2NFZGaWhGOFJrQ3V3LTVGczdhUzNiWGN3M0dvMmxQQVBTU283ZWtnZ2JuOF9WWnB3Y3NOU0o5ZV9qQkNfRkwxZnR1eXN5MWpBY3FpTGFIRQ?oc=5",
-    "fonte": "Diplomacia Business",
-    "data": "2026-12-18T08:11:55.000Z"
    }
   ],
   "seguranca": [
+   {
+    "titulo": "A Polícia Civil investiga a denúncia de um jovem de 20 anos que afirma ter sido agredido por um GCM (guarda civil metropolitano) durante uma abordagem no bairro Planalto Paulista, na zona sul de São Paulo, na noite de 2 de dezembro. Segundo a SSP (S",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96YlUwamt0aFNFRm04RHEzNHBRN1dRTHJIUHBBVkVua0YzM1RGQzVlSXp4UTI1TEdYMVZ0cWVWU0tUMldrZ0lFbmN1SVNVYno3cDZCNjVR?oc=5",
+    "fonte": "Instagram",
+    "data": "2026-12-19T10:00:22.000Z"
+   },
    {
     "titulo": "Polícia Civil e Corregedoria da GCM apuram denúncia de agressão de guarda civil a motoboy em São Paulo",
     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQLWQ3VjR0SDRURWhPVHAwODlVMmhXemNjclZPQ0hmZXY3SHNGTG5xem1FdFJCMGdwcndWWHJyVV9SOEE2VXJKa1Qzc0I1R1ZWUmFyVmI3VG5xYjdhYUVkOGVTeWVjMXZScXpfWjRYMVBSNWpXMU5mWFpuN0x5OTNKQnVpXzR4MXdmckc4c1A2M01HWkNOU1c0cXFQV0ZwQjFFbThCeFQ1aURwb1EzejFjU3picTgzbHh6eXRmRU1GRFM4ZEpINkJ2N0d4dkFJZzBKYXBoZjFTVVNkNG11X3JHdEZTcHQzUXJrWGp0eA?oc=5",
@@ -159,12 +165,6 @@
     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZFVLRnRmNjBBWkNJSEJSUHg2QVRFcVE3YjZQYmFDSTNzN0tJc293ZjUtWXJaTVdERTRUYzcyTS14dUd0NHE2aUc5VWFNNlljX2dsUFkyVGNwOXR3RUxSdG5CYzhVTlBhNXRlajlYUmRYUktGQUdZZGFGTFpEblJwZ0E4clFjaEwtY3ZSdGJ2akVWdmJhWVVLT1REblh6MVU4N01qSm9ZS1NMYVhZeFB6MGtXZUk5c202QXQ2T2liRl9GZkt4RExPeVh1V3g3eVFHcV9RMXdyMzZKMk03VW1ZaWdvdHhzR1E?oc=5",
     "fonte": "agenciasp.sp.gov.br",
     "data": "2026-12-18T15:25:05.000Z"
-   },
-   {
-    "titulo": "Com foco na segurança pública, Polícia Penal faz 52 escoltas por dia",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWi0yNDJ0c2lISk5zcV9hbnMtVmhuQnVhOFRUMlFuR1Fnc0xrN3VEdExiNVllZDhwNTJjQzI3QXItbTlmZ2swRVVlSWd4akFuaWVBMHl5U0NCS3RZc1BVUUZueWI5OWlTYUNERnlfQmlTQlVUNXhmbU4wYzlHbnhQLU40NEQ5d2hBcm9VYjdkNHZidjRlYWhnNkJBdVdzVWdXVlpOUWJvWWUwTm95TGhn?oc=5",
-    "fonte": "Rio Verde News",
-    "data": "2026-12-18T15:12:15.000Z"
    },
    {
     "titulo": "Quais os desafios de Geraldo Alckmin no comando do Ministério da Segurança Pública",
@@ -297,12 +297,6 @@
     "data": "2026-12-18T23:46:34.000Z"
    },
    {
-    "titulo": "Quem é o diplomata Audo Faleiro, futuro chefe do Itamaraty",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNVRGM1J6WEY5VEdmbDNJVmpseTdacmNvYXVsQUdoVmozU2pnOVFRSk5xaHdEZ2tUY3RRa1RKRElQODFnYmhRZ2tISmF2Z1lGdFJEYkQwZDMxUnlZUnMwSHJMYmZ0QzkwMkV4X005OXJIdHlRTTNJWXlhS3dyRm5sZzhWaDFhTlB2WXVpMVFDc2cxcVpQcmxIY3ZsclM?oc=5",
-    "fonte": "CNN Brasil",
-    "data": "2026-12-18T23:17:50.000Z"
-   },
-   {
     "titulo": "Projetos sobre IA e big techs buscam equilibrar ganhos do Brasil, diz secretário da Secom",
     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOEF4MjlqZnh6dS1XeDloaDhpS0dBVXhhTmZXZjVaTEdJZEEtUFhXN01LRjQ0RXJxdGZUMHo1RjZxQ0QxNThOVDRVdjY2SlZlRnktWHRsSWlNRDdWcThuMnhHYWhVY1lBeFh2YWdoS2I3WDJqQ1daZTNON29JbWpLTVFrcWxHdGxqWXk5US04akRUbjJRSDk0el9IZzRfMk0tNkdCbnJSVm41Q2FVX09mR2EwZkdLZlNpSXFscmdzU1JuT09QRHc?oc=5",
     "fonte": "CNN Brasil",
@@ -345,6 +339,12 @@
     "data": "2026-12-18T15:17:47.000Z"
    },
    {
+    "titulo": "Linda Brasil protocola indicações ao Governo de Sergipe para implementação de políticas de atenção às pessoas migrantes e refugiadas",
+    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQQlVSNzVrdWNqM1cyUXJ5Vkk1MnRJNDlVb25EY3NfSzEyY2FFeXZfOExGNUhhaFFpb2tUNHJTMEEtUFppS05WLTItSHNFZmlxV3pZT3VLamxNNThMTGxKcThuSGExWlNhLWN2MFZBM0FIUUlDb1dRRm9UWXJYcVQzc05YRXdhWTJWYUZJUWs1RzZHMEt4VU9tb3VoS2I4TzI4SDVKd2xuejd5N2lxc2NGNUlXMXpXWGltM2FxNXhicWh5NUZYMjZfcXFaRGJiUTltYWpSVDdvOW1ZOGUyc0tNcExxMU9nNnZ2RFE?oc=5",
+    "fonte": "Assembleia Legislativa de Sergipe",
+    "data": "2026-12-18T15:10:00.000Z"
+   },
+   {
     "titulo": "Gilmar critica \"liminares autofágicas\" e defende reforma no STF",
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNmdlZGhlcnNpWkloWnh3QkwxeHFUbDdSZklsWm1hdjJBN2FKc3paSXM5a2FyUkp4LVZrbFI4QW4ybDg2SUJ4RExVbEp6anNqQ0wwNHVqMFV6WTBrRG9xczBXRHdycW1TX3JqNDRlSEZtS1Y3M3M0QUt2T0ZtVXpULTRRVHVIcWg2VE0tWFRBcml1cE9nNWRVZDRNdTVScHN0dlE?oc=5",
     "fonte": "CNN Brasil",
@@ -363,13 +363,37 @@
     "data": "2026-12-18T08:00:00.000Z"
    },
    {
-    "titulo": "Base Brasil encerra ciclo de debates com foco na construção de uma Política Nacional de Esporte Seguro",
-    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZlZVdGxVVFdtbldJeFBsUUZLNFRGZ1Z4MXQ5MDU1dDFjaFQ5a1BQOVB1TGhabnF6OThLZks2S240eERtR3hMTTJJU1ZweU01enQ0TjNvZE5Dc3RWN0NfYkdEek4zVWlZbV9qYkVUeXdQOUNwbGNHcVF1VUo0UzRNZl9Tc3hOdmdKVVBiSVlfWURkMWlEal83OHpmaXA5Z0VhMUhoYlkzX2tFQXZhR0RrMXY3dTNBVzdZRWx6LTI3blY2NDNrZW5zbzM1ckpPRWQxdFdFMndYVGozRHlB?oc=5",
-    "fonte": "www.gov.br",
-    "data": "2026-12-18T07:37:15.000Z"
+    "titulo": "Alberto Rollo: Caso Deltan mostra interferência política inaceitável do STF",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMGhsb3F1S3RIMU12UVh5Z3N4dGJlUVhjaXpiWERVdlloRWdTekZZRUxaUEVNSXVBYnJ2QndkN0tqNm00RVNqYmNybjJjRENJSU1qaTRrQlFPVl9Vcml4LTFjeUxaQXJ0TzVjcDhsbktPa0lHSFV0TXpqMF93SmF5ZDNpME1GNy1kejQ3c3h1bVR6VjUyVFNXcjZKNlktdFpsaXRqWFQtTjFJZThnbGozbGRnWQ?oc=5",
+    "fonte": "CNN Brasil",
+    "data": "2026-12-18T07:49:43.000Z"
    }
   ],
   "alesp": [
+   {
+    "titulo": "Totonho Munhoz é diplomado e protagoniza demonstração de respeito na política paulista",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOa1ozbjFHdXFVREhmRnIyb3VXYWtMRzNwRDY4TnVCUTIxWHlkODcyZFBDdkFtTE95d3JlQmc5RTdUemphUTNvUUc2VGk2STR6ZllkZ3lhWlB3X1dWMlNrME9vN0F1VGdfVU4yVnhTRUY2NVFYRzZaMl9PLXlNdWQ2UXJBR2dfSllpQkZwUDJack9fSnpMc01kUXYtNGE1b2diTkN4cUFuemsyRks1d0ZhbWZfRTYwYUxzOUtMYjQ5UHk?oc=5",
+    "fonte": "Gazeta Itapirense",
+    "data": "2026-12-19T13:33:14.000Z"
+   },
+   {
+    "titulo": "Mário Pardini é diplomado deputado estadual nesta sexta-feira após votação histórica nas eleições de 2026",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVkRZUFBYUGw5YjFWVnJTellaMlMyVXZtUWJfWEtoNk91ajQwOTRjcU9BTy1idXdyMDNPT01Uc2R1U0RtZ3hpd29XUy0xMEotOHlTY1ZhX0lHQWRpby10TURqV0NqV3luTDBHSFdPVUdCTW1naGJZR2U4OHFuT09BZGF2RXJFNE1lSUROUUp3?oc=5",
+    "fonte": "Acontece Botucatu",
+    "data": "2026-12-19T12:07:20.000Z"
+   },
+   {
+    "titulo": "Sete deputados ligados a Rio Preto são diplomados pela Justiça Eleitoral",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVndjYlNsSXM0bV9ad2N3ZUhKZjlfdTJ1UmdsWUZERWU1ZGoyTVo4a1M4Ry0tdWgzQzVRc1lNMzhGcFNRWEFiR19mRWtpQUVvaGRtT2xnMGdHVDc3VEJrdGtNME9WWTVmZnZBdjdhQU1JTnZYMm91M2hsaWRTQ3lNZzROTTRsNERkWjhqWHcwQ09SN1FJdHhwemd3RXlCc1JQdmFXc19CcUdTdmtwbk9uM1hBMDM0SEFEV0E?oc=5",
+    "fonte": "Dhoje Interior",
+    "data": "2026-12-19T10:58:00.000Z"
+   },
+   {
+    "titulo": "Professora Bebel é diplomada para o terceiro mandato",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbk16RXlGVmszZEluVURVY3VpNm1RWkMyQi04WGZrbnBOcU5OLVI2NlROVTFIaFJ5Z2tiRzV2aWduR1lNcFRYMkk4bmhKeEtIZHFBaVNtcXB3Nk5kQkxyZ0ljRHJUSkNXd3JRQ1JDMUtaMTctNnVBT1ZRbmRJNExXWGJDTmhNWm14QWo1QkVTSm0ycEJHbHdVRU1wUVd0YTEwSjdfRFRWM0dYUDd2WldJZkU1OXpwS2FwdWfSAcIBQVVfeXFMTkJrUm0zUGQwYkh2dFU3YndPYTFIRkh4c2dIVFBGdm5iRk93cTNYUndtMmhkTHFYb29ZOGVxaWszNS1QQ3A3Q2daUnlvX05GQS1MTHpDRHE1a0RNMV9FVFk3YTJmX3EwLV9telRPZTVEQXhHRlJ5SHNQZUNrYVJTMi1rSkxja2dnNzZIQjAwMmZYX2FDV1lyYWZxRHMxOFBXUVBfX3g2Q19UNUZfcVZia0VzTWRkelNZWlpVU1pDNFprc0E?oc=5",
+    "fonte": "Gazeta de Piracicaba",
+    "data": "2026-12-19T10:12:00.000Z"
+   },
    {
     "titulo": "TRE-SP diploma Tarcísio para novo mandato e parlamentares eleitos em SP",
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMUpZd01hT2RYd0JCYmxocUY1Yml6LUJoV0JfMGZLZ19UZkhKcXZ3MXZndzJ5RXlxY1Z5eGhMVmpvUXpCSy11blFxVHI1T0tVNmJMeW40WUxKWTRRS3VhWlNHQ2w5TDBYUXF2M0NUQjRoRjNsbzJaY1VJQk5YU05pNzVFRkFzZkg2SlNKZUU4Zy1uZ0pHLTk0MDIzcw?oc=5",
@@ -399,12 +423,6 @@
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaXZRcEVwc2NZV1RoQVZwb2hSX2ExZkxUNzZ1WW9KUHQxWUVYQlg2bExwY3pQRlV3SHhyMWxQWjE1Z0ctWkFEZ09oRG5ZZ3F5eWR1NjNsOHRva2lZblRVRXZOOFJsMExMS3Nlc25GRFZIeVRlWUtBTXVaSEtmYzRicHZaeDdZY1Q3QnJpamFjUHY2dFdUSnFwUWY4MFdWdGxQWXV0SWVlZ180UEZaTndVRE1R?oc=5",
     "fonte": "Metrópoles",
     "data": "2026-12-18T21:13:00.000Z"
-   },
-   {
-    "titulo": "TRE diploma os 10 deputados eleitos pela Região Oeste de SP",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1sNGhGZFlhdGpCS0x6emNvUDJWMXV3X2RVdnQtSHdmZzRJeEl5a1c4dzJpaWtBOWdsZ3hibGJ3TjRIZ1hXNGE4WHFxWExzc2lVTmNlNTlIQWdVNWhLVWt1TVd5RDk0OTh1clZXRkszUEJlQQ?oc=5",
-    "fonte": "Giro S/A",
-    "data": "2026-12-18T21:06:32.000Z"
    },
    {
     "titulo": "De São Caetano, Thiago Auricchio é diplomado para terceiro mandato | Diário do Grande ABC - Notícias e informações",
@@ -441,24 +459,6 @@
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSDZjWlRZWVRWZGVIVnBSaTE2ekJGMVBteUFJT0hLQUdGX0MzNFRqUjZBNERJTjZJUmZicmQ4T1N2dlVJeTQyR0NYRVNXOWZPY0FJeS12TndxeVlkWlY5YUFBczRLeFJJcEVXQk43Um40Q0dTYm5pOG1sUFFFRF9OOE9lMWZjaURLd01VU3ZFYnp5TDhEVWVCaUdSQdIBoAFBVV95cUxNSzJJdXRpOUtTLVZoWDhrb3loTVFaZGZ2dXNCYURpY21FVmFvVkJ3aXpCT1p4RVJYVG1GWUJXZWpTM3pRUTRRLXdVVWs3ek04V1JnR20yV2NBQm9Fei1BZ1FneWZRR1lCLTl3U00zWUZoT2taQ0R6cDk2ckJIaERTSGxZdE9BRFlkOFc4MC00aVoxQ2g4S3dsbi1xQVVONDVx?oc=5",
     "fonte": "Guarulhos Online",
     "data": "2026-12-18T19:08:27.000Z"
-   },
-   {
-    "titulo": "Eleitos para a Alesp são diplomados pela Justiça Eleitoral",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbTAtbVo0SGRMMnlwOUpveWJZYnRzT3hwMEYxc1dBSzNfclFzNzgzYTROQ2pfQ20xX0VFSFYtM1lGekM1aFFGRWVLSVZlVWtKdFBFSzhqaDVmYThMVEhGQTBsZzFHdlNUbElxVDZRVzRPbjRFWEoxcGNkd19wMFhaWHAyZWdnZXBzUWlIU3hlZC1XdHhGcHFubi1vUllmUEFFZjlhNmln?oc=5",
-    "fonte": "Assembleia Legislativa do Estado de São Paulo",
-    "data": "2026-12-18T18:47:00.000Z"
-   },
-   {
-    "titulo": "TRE dá 5 dias para líder do PL se defender em ação de fraude na cota racial",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUWwzYVRxYUhJc25ySTE4U0hmd3RXOHlsZnZwYlJTYk9NYXF0VUcxQXMwcml0TTdPQ2szajJWclFvVV91T3piT3NjdHU3Q0U4NThUaTJHakE0SE4wTFVxXzBxM2FqcTBueldKQTZpUzlLbmNFa2g2TE1NR2RzTFlwOVpJazJnOUtoMGJNc19TTmxaX3l6cUlaVzJIUEtndjB2ampJdjFZdFpmS2s?oc=5",
-    "fonte": "Capital Política",
-    "data": "2026-12-18T18:43:00.000Z"
-   },
-   {
-    "titulo": "Projeto na Alesp quer proibir visitas íntimas em presídios e na CASA",
-    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPdzZ4ZEtwdUZfQldPVjl2cktXakNqX0thUVJpSFVUT3VRRENEZ2xiak9KUmkxVW1aTXJ1ZGE0MjZwT1RyVEVodGl2dUZjQWxIeGhaYlhNSXVDa21BSUpETXpJckNFQzNoeFVHWFlVTTdoMzl6aWdBVnlRcEFBQ1BkeTNnVnRVOEZsOW5XZnpwT19tQi1oaEFZNl9vS2J2QWJickFveFlZUkVtTm1LZUE5MHRJbzhxbDRGdXctWHo4QTAyUkxwbWFBa085dU1rUklPV2RDOHkwanJuMERHRk8telo3cjZESVFGa2o4eHpSY0xkZm8?oc=5",
-    "fonte": "www.correiodamanha.com.br",
-    "data": "2026-12-18T18:36:00.000Z"
    }
   ],
   "missao": [
@@ -493,16 +493,16 @@
     "data": "2026-12-18T19:21:00.000Z"
    },
    {
-    "titulo": "Nunes nomeia dirigente do Missão e porta-voz do MBL para subprefeitura da Vila Mariana",
-    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQYk0ySlJ5TXJrNlZRajVRN0ZqQ09aRXhndmJOVmo2MWN3LU91SlZPbER1R2t6dzJZUUtSZktTNkM5eHVGbEJUWnh1QlNNUFhOLWRiZm95SG1WX2RFV0h3b0xjbl9TR2taWXdXNzUzQWJ5NUFERldxQk9SRlVNSFk1TE15RWczMlphR0ZLQjI5M1ROUmh5MEMyWlpWU2lFbVN3ZmNwSEhIUUFuZmN3ZGFxSFpDMC01elBwdkFPYm5sQnBWLVFkVXpRRlNNaGhXdklQQTV3dEp0MHVoa1JWaEVtWURxNWlqRWJY?oc=5",
-    "fonte": "Repórter PB",
+    "titulo": "Painel: Nunes nomeia dirigente do Missão e porta-voz do MBL para subprefeitura da Vila Mariana",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdkd6aGl6YlJmc3RtZ3RUVklwMXByUGZ5S3hOSWlBQklsQ3FrMjFBTVhYbG5CR1hoMlZjLU1ETkZGOVV6Uy1vZnNlUTlucV81dnFMVWpuYjlQanJBQ2R2bC1HdHNMZ2plaXRPMDVnMUc1NHNaVDNBa1kxUmZ1OEtBcmRzdUhZa3RmeWg0djhXdERkTjZfaVliVnRFYTNQSDM0eDBGNFFXRFRJSW1ZeWl1cXByMlhTV3ZfbVNPYmxXUjliTFJmUGMtMXlTT0dBakFvRE1yNHBlaGRraU9TZXc?oc=5",
+    "fonte": "Folha de S.Paulo",
     "data": "2026-12-18T19:17:00.000Z"
    },
    {
     "titulo": "Coordenador nacional do MBL é nomeado subprefeito por Ricardo Nunes",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbG5lUGJkRE1vNDM0cWRIS1FqT2ptMW9wS0Jyc3hzb05HY0ctb3lRamdIRHVtTVlGdXp6eEJNc0dQTk9jRHdjcXFWLS0wVXpmUHQySXFqcUYwd093ckpXVzhXTmdpaEx6d2MwWjZUNnBRVXpaM2JBV0VVNXIzVnd2YzVEa0c2RG1OQV85ZTIwOXJPT3B3VlRhVGtiYkxpV1gwM3BLQzhWcFp4SUQtZmY2ZlNybjTSAboBQVVfeXFMUDdGc2hvdDVHUW1nVEpwa1lqeE9Dc1VHeEVncXQ3NUR1WmtyMXo0TFBKTjlmT196WDQwTVVqZTFaYmRqdENqVTB1RVpjMERuc2RhMFItX3p6OGc3UHZIT1V5d1ZjSkNjeW4yVmdxM2JGUFgwa2stbEZCdmZqQjZuMVFmcjFJY2JVUlVBZjZFZHFiVXVRN1doWDFNVmF6MkkzZ3FKOXl1cFl2cDByclQ2T3pkWmJzZ1dvUWp3?oc=5",
-    "fonte": "Diário de São Paulo",
-    "data": "2026-12-18T17:04:37.000Z"
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeHJnWFVOUkhLVTBSREM1T21PZ0UzOUdZcDRXRDNIcWxCTktRWldEa2xoeUZxek9ENU4tTGVyY1N2YVJQUDV3ZVVBQ3lfMTN1ZTg2SUYzUG9sZzZCU3FCc3VZaFlJb21yamdkbndsTDB6Ym11VHozZldNa0stY0dVdWJzV0EwNk92Rml0d3lKc3lPd3lrYVBzQWhVcGhKZGpPazJGN1IxdUVjVVNtYkZ4eGczeFQxR05wT0tmTGppTQ?oc=5",
+    "fonte": "Metrópoles",
+    "data": "2026-12-18T16:56:00.000Z"
    },
    {
     "titulo": "Cleitinho aparece com jaqueta do Missão",
@@ -519,10 +519,46 @@
   ],
   "regiao": [
    {
-    "titulo": "O Mogi Shopping, em Mogi das Cruzes, promove, neste sábado (19), o Natal Inclusivo, uma ação voltada a pessoas neurodivergentes e suas famílias. A iniciativa será realizada em parceria com a Clínica Aurora. A programação contará com um encontro co",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA3NmZicklGcE9UQkdyQ1RuQlJjVUowSnlfZzJ4VW1oQkI4NDJMdHBUMXR4ZUdsZnN5M1FtdHU5ZVBuUzZ6eV9wLU1tXzFBV2VFRkE?oc=5",
+    "titulo": "O governador Tarcísio de Freitas está em Mogi das Cruzes na manhã deste sábado (19) para anunciar medidas contra as enchentes que tem atingido bairros como Mogilar, Ponte Grande e Rodeio. Ele se encontrou com a prefeita Mara Bertaiolli na Prefeitur",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0ybnJVVDVxRWs3RUhmZGdOODg0eU9JaXRSdGVaV05BTGp1X3hMVFpycFY5YW9aZ1Rka1I3bWpxZzNacDN3UVVSQmkxdENvYmFjVXZ4ZEVR?oc=5",
     "fonte": "Instagram",
-    "data": "2026-12-19T00:59:02.000Z"
+    "data": "2026-12-19T13:14:00.000Z"
+   },
+   {
+    "titulo": "Governador de SP visita abrigos e áreas atingidas pelas chuvas no Alto Tietê",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUndQa2Q0M01sUXNhekVlU3VjdGYzbkx5OXQ1OHQtdkRxZmI4ZWlwYjIzYWJ2dERXVklDSUZIQ3p1a2hCWUU5SW1pdEtHdEsxbXBacTV6MDdkOFhFM1Awb2tPRG1FWEVMNEN3TEloZnVWSFFDUkMyaXFfWDlERWQ3c1FjZkFlbTlhMzVtN0NzLTdJMnRfNXc2OE85Q042d05MaG1rSEUyOUJvUGhhY3IzNnhxY0hCdGJIcHU3bG80cw?oc=5",
+    "fonte": "Arena de Notícias",
+    "data": "2026-12-19T12:57:16.000Z"
+   },
+   {
+    "titulo": "Tarcísio visita cidades do Alto Tietê atingidas pelas chuvas em SP",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbEVMM2JrRFpTaThSTkZmMF96OXJBY2pYdWpieHFRU3I2U1hwS0V1V28zQ3lvNUFzWjBzeFVlSS05LXNHR1BUaWZMTVlmVzJYTk85RlZGdWxpTUd0WndQaXVmWTM3T0NJNndlcHlCcWZJd1VXWHRxWTRZZnJTYTlkX054OF8xNGlfZWxqSl9EM2JpcVZVSjQtR2RuV05iWjlWTXlqVld3?oc=5",
+    "fonte": "Metrópoles",
+    "data": "2026-12-19T12:42:00.000Z"
+   },
+   {
+    "titulo": "Três represas do Sistema Produtor do Alto Tietê operam acima dos 95%",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVi1hNFJhN09DdDd6X0NPQWJOTGZmcUVBSkR1Y29uWGpqZzJQTTFvUDlDWklLZ2FkRUZzNVA3eHBocmRVVjZzQlFBaUhJaURkR0wta3dnNHh4NVBQN1JVWFpvUEluTUh3bFNPakljbkZ0b0dBZHAwTEJ4Vks4N2tReXhob1cwNWF6YmFQU29ybkxDX3RBdE5Kb2FqWk1SclpCcFJxZkRoWTk0WlZJcmwtTXNSbHQ5VlJGSFplTzduTXZXdw?oc=5",
+    "fonte": "Diário de Suzano",
+    "data": "2026-12-19T09:00:00.000Z"
+   },
+   {
+    "titulo": "Tarcísio de Freitas visita cidades do Alto Tietê afetadas pelas chuvas",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWldsTk9GTjVLRzd3UGNlZjE2TUZsME5EMXNBY3ZTZU5aejFnWkhDSGQtc1pCT2NzbW9BeS14TUVLNXRoR3VqeHJkMUFKMnNhYWxsMVY2OE4zRTNyZHJxZWlnRHNFcHBYM3ZJM3FnbkFXRFZyd2RLSnMyMy1zV0xGazlvZ3I5cUNNTlZFQUNfXzQ2dkJyTlpxZXV0R2hZb2ItS2tMSkNQVU4yQ1Rnd3RkTVhtYVBIQQ?oc=5",
+    "fonte": "O Diário de Mogi",
+    "data": "2026-12-19T07:00:05.000Z"
+   },
+   {
+    "titulo": "🚨GIRO DE NOTÍCIAS (14 a 18/12)",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYWjhlZ1RvMXhueXlLNDFZQlZMcS10RFc5VDhDNU5JZ25fcUcwdFFyT1kxSENRWWgwNWtZeVJyTVh3RTJ1R0VCZUt5TkNxNUZRV0JUUU13?oc=5",
+    "fonte": "Instagram",
+    "data": "2026-12-19T06:18:47.000Z"
+   },
+   {
+    "titulo": "Governo de SP envia ajuda humanitária para famílias afetadas pela chuva no Jardim Pantanal e em Mogi das Cruzes",
+    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOTVdjbmhINmZlWS0wSXFkZ1UtQmJFY0dWd2lINV95TVppNU9hNDRKWU5QN0tBalhxcklxdUVHNkV2SnVkMG1NQTZMM0lkY0F1T0N4TjNjakNDVnB0TC02UnM1alQ1RERZT0hoS0cyZWx2S09YU1lsNGpxcElRTHpsVUt0YkNYNThaZ21MQmNxbVE2c3AtQnlOY1RyQjBTclJIT1lqS3A1YzBqc0U0dnhCdkdtNVNSMnJUeWw1YTE0czRIRGxjeGRfVG4xdTN4d2E1MXNmWjF5X3JqcUtqZ0s4Z21kVkhiLW5ENUVYWGtpWFZnTkdXTHc?oc=5",
+    "fonte": "O Repórter Regional",
+    "data": "2026-12-19T01:34:10.000Z"
    },
    {
     "titulo": "O governador de São Paulo, Tarcísio de Freitas, anunciou, no fim da tarde desta sexta-feira (18), uma série de medidas de apoio aos municípios atingidos pelas enchentes provocadas pelo transbordamento do Rio Tietê. Entre as ações estão a concessão de",
@@ -555,12 +591,6 @@
     "data": "2026-12-18T21:34:34.000Z"
    },
    {
-    "titulo": "🚨GIRO DE NOTÍCIAS (14 a 18/12)",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYWjhlZ1RvMXhueXlLNDFZQlZMcS10RFc5VDhDNU5JZ25fcUcwdFFyT1kxSENRWWgwNWtZeVJyTVh3RTJ1R0VCZUt5TkNxNUZRV0JUUU13?oc=5",
-    "fonte": "Instagram",
-    "data": "2026-12-18T18:32:53.000Z"
-   },
-   {
     "titulo": "Mogi das Cruzes decreta situação de emergências em áreas atingidas por fortes chuvas e alagamentos",
     "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQVkY0bVJDaWNabHlCVVBhdENILU9JVFRlamlUQUFGOVNzYkxtRkJzck5ka0NWUllXekpuX3lpUl9HQm0xMHpVaERvNEY3YTlMQy1PcndDendrdTB3SGZMM2g0eW5FWXYwVWJCM2txejdhR1g1ajZEU2N0a3NNQWJ2UkJVaHJyZ3JyaVcwUGtPUFo2cE9RaDJ6dGlKa0MwN0c5b1BzeGM2YjVYeDhLd3E4b3pJanJjS1N0c0FTOXNBaTZ4ZDR5Mm1NUVkxZW51LVlqZFdUaTZidGI4RkduNFhiM0FSY0VLcUlVbmRXTnJPby1HWXlDbFUzb0RiR2J4Y03SAY4CQVVfeXFMUDAyaUFTaTFPT0d2Ymt5Rm03UnJ0SGU0d2E1XzVKQU43N29ud1ZFdElUUTUxQnA5bUNVdENnY3dsRm1QNW5rYXlucjRycTB4YlZKQ04tVzA2Q3djNE5ROHU3ZVFYU2UwWG5URkdYOE9EbGFlR1hDa00taEduM3VtTDJ6dWpLNWdTUnMxczBfQ0M5eHlwbnhYaWJjSGphZGZ6bjlPUWYxdFlfeGpKSXdFdXVBakdodFBEckhGcjY4SUplZXRQR1U1SkpGbUtlZVJXWWtoQ3hQNnFMa21Tb2ZWdDFuNU5SNXRUZV9KUUpfaEY4VnhLWXFmUnJaYnAtVDZLeHJWdlRVRDhiTEZhNHhB?oc=5",
     "fonte": "G1",
@@ -577,36 +607,6 @@
     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeTEwQkpzOGhNdDNHYUJjMk9rZUljcHViVEtJdV9HWVlvU1g1dnNDOGdyS3FPTmtZcnU4bDhCd0lyblhXNkYyOUJ2LXN4dVJfWHhGUnZYMDc4TFJwU0ozQUlUZXpVcktQb1g4dnRSSnBSX2JJVTZxWGYyNnZBanVMR0h1cDZWamY4UDhhSThPZDQ3Nm05b0RDLUU1RHZ2X0RKQlJRVGhoTHV5cy1QUENfQ2dDVm5hTDJMUnI5RDhwYVJIYWlBQUx2N1hWR3B4Z29ZcHA4TtIB4wFBVV95cUxQSEpIZEprSlkySDd0bk9MRTRTRVJPT0dubWNyWWI5MUZkMnp1V3YwVl9XVTJLMC11X1lWcEZYckFLWGkwdmlBYTlqdlRWVWE0anlaTi1PSmZ2bERicmlNcEVIR0RtUngyMnZFSWZ3VHY0bm85SE9haHN3b3h1NDN1WTJVZ052OWFXNWJUSkV5OWppYU9vcnN2b3NOaXJ6OGVOOFpYZnlscnlIX2RQS3FZczBqclpTbnkzRHRfUi1VdVA1UTU2MG56N0pnS1ZxLUZFdEVsbU53UmZjaVI3N1hoUVVpTQ?oc=5",
     "fonte": "G1",
     "data": "2026-12-18T14:50:42.000Z"
-   },
-   {
-    "titulo": "A circulação dos trens da Linha 11-Coral, que atende Mogi das Cruzes e outras cidades do Alto Tietê, terá alterações neste fim de semana devido a serviços de manutenção programada na rede aérea, informou a concessionária Trivia Trens. As mudanças te",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yeGdZVjI5YzFRM210NHdFckcxTUNwN1RKT2k4WkJNUkttcW9HLVJ6WjVreGNvd1ZSNGotei11dUd1aXo3YVhMbTlIQVk3Q0w5REE?oc=5",
-    "fonte": "Instagram",
-    "data": "2026-12-18T14:33:53.000Z"
-   },
-   {
-    "titulo": "Alto Tietê segue sem previsão para o fim de alagamentos",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRHNRc0xseXRWRjVUem95MjNyMG83d2FhY0Nvb016RHNiU3ZJOG9STmttV3pMMWoxVXh0UHBQUkwySkF1QXBKUEpFZjE0b2FDVUlKcENoaTgyTnZjSk9iVzJWVkY3ZWg4eFFUelJDNzlpN08tMzB6am0xRFFkaC1GOExjTXU5dFczZ3lXVzc3Nm4tVEpPT0HSAZsBQVVfeXFMUHZOV3lCSEh2VEJqY2U3ellEenJXZzVCb3BmeDlWZDJLMWdoVjNDZ2cxTXJuamlOSkozQ3kxc3R0OW1xS1YyWDBhWEdXVElqRnF4SHRmUWJ3aGx6eHdqaE8tUko2dWc5azZIWjZUVjBicFBwMXZRM2NuZTZnWUpUdXhZWW9CZXZ2WGY5YmkyNFZJaXpIYVdfVEFjeDg?oc=5",
-    "fonte": "Guarulhos Online",
-    "data": "2026-12-18T13:58:20.000Z"
-   },
-   {
-    "titulo": "O Mogi Shopping, em Mogi das Cruzes, promoverá, neste sábado (19), o Encontro Pet de Natal, com uma programação gratuita voltada aos animais de estimação e seus tutores. O empreendimento também contará com horário especial de funcionamento a",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE53YzBXbWVGSktuT1ZacWQ4MUJ2WDhRNzA5RVFQN0sxZk1YVWluY3p5QkQ5NDFwNEdVS0hyS29uVTZkbU05d2V0RXA1TG5IcXF3UFE?oc=5",
-    "fonte": "Instagram",
-    "data": "2026-12-18T13:55:55.000Z"
-   },
-   {
-    "titulo": "Alto Tietê segue sem previsão para o fim dos alagamentos, diz diretor da SP Águas",
-    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPb2U4VExTeHRfM0R6bVIzeVZOSmo3NFI1NVo0WUl6Y0UzQjU0ZFFpU2hTaV9RZnJpNEIycTNhREZBY1Q2WUxIX0c2WjRmZTJIdXpmMWw2c0JFQ2gweDlsWTNhTlg1NXNoZmVaRkJzVVliTlctdm5veFg2MWxVTTIzYVdFMUJDZ0RYSjE2WHZLTXBWQmFPbGxxVDVDSWV3Y0J1dTduMm53bXNQcHdJX3pJVkIxTDYxamdDbUZpZGdQZnBvS3JESDMyTVhEeUx4RFdKZ0JxQ1ZDM2JjTThvY2RqVHdMak9ZcjjSAfYBQVVfeXFMTW9STVEtejVVRUcwTlNfRkItMm11eHlRTFVHRkdUQUhBLVJNczIyOFRZdFkxaXJYTVdBNFdLWEJkY25fLWNfdWwzak8xYmlWdUVEcGtEZUROX3lSM2lSVDRuZUNNdzVHTDUyQmI0X1hGc2VhVm9jZFY3UU92ZzBpUnMwTUR4dW1lXy10RHJkM3BUOW5XRnN3Y0Nqc25mZHR3UmxvQjBnV09zRmpZYy04UTBlQy0tWHJwQ0lQYmVWRG9yeDE0Ni1UT3hQQURmX0VTakZTS25RZmptelRHbjdoT01CS1R4bGdxdlotR0pwWXoxdUgyU2hn?oc=5",
-    "fonte": "G1",
-    "data": "2026-12-18T12:27:06.000Z"
-   },
-   {
-    "titulo": "Alto Tietê apresenta plano de ação para fortalecer ecossistema regional de inovação",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZUJNUEFxWjRyeldXZnVhRFZSWG5OTUh5bFFWazVXUHVVRXREOFpzOVFab2xvMXVRczctSmhPdXVvNFRDTHlXQjBncFc4WVVicUZrTTVjOE9vMWo2RTQxdHJDc1pMaXBpOC0zcWp2dmhFTEhxak51Tzdfbk1wUnl4QThYN2lER25acjBCakFOajlMZm9VUTc1WTNsNzJaZjJqY3VNNHdNcFNmOXhNSUZuS1JWMGVSbE4wUzJEa0ZjQUFJcEk?oc=5",
-    "fonte": "Portal News",
-    "data": "2026-12-18T12:09:06.000Z"
    }
   ]
  },
